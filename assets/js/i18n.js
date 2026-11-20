@@ -83,10 +83,7 @@
     'p5.t': 'ERP Modules, Reports, and a Mobile App',
     'p5.d': 'ERP module development for clients, including as project leader. Summary reports were sped up with MongoDB, large exports and imports moved to Python Flask with a queue, and a mobile app was built with Flutter on top of a Laravel API.',
     'p6.d': 'A Chrome extension that fills forms with realistic test data. Fields are recognised from autocomplete hints, ARIA labels, and nearby text; it works with React, Vue, Angular, PrimeVue, and MUI, with Indonesian (NIK, NPWP, phone numbers) and English data.',
-    'p9.t': 'Go Boilerplates &amp; Architecture Research',
-    'p9.d': 'A starting point for the team\'s backend projects: a Go modular monolith with JWT, token blacklisting, and security middleware, plus a Rust (Axum) version. Before the financial platform was rebuilt, I also prototyped Go microservices with gRPC, an API gateway, and an RPS load-test script.',
     'p6.shot': 'A registration form filled in automatically by Smart Filler with synthetic data',
-    'p9.code': 'boilerplate-go folder structure',
     'link.discuss': 'Let\'s talk →',
     'link.github': 'View on GitHub →',
 
