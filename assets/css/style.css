@@ -189,16 +189,67 @@ button { font: inherit; color: inherit; }
 .tile {
   min-width: 0; padding: 22px; border: 1px solid var(--border); border-radius: 18px; background: var(--surface);
 }
-.tile-intro { grid-area: intro; padding: 36px 36px 32px; }
+.tile-intro { grid-area: intro; padding: 36px 36px 32px; position: relative; overflow: hidden; isolation: isolate; }
+.tile-intro > :not(.kaori-layer) { position: relative; z-index: 1; }
 .tile-stack { grid-area: stack; display: flex; flex-direction: column; background: var(--code-bg); color: var(--code-text); }
 .tile-stat:nth-of-type(3) { grid-area: s1; }
 .tile-where { grid-area: where; }
 
 .hero-id { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 22px; }
+.avatar-btn { padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; transition: transform .2s ease; }
+.avatar-btn:hover { transform: rotate(-6deg) scale(1.04); }
+.avatar-btn:active { transform: scale(.96); }
 .avatar {
   width: 72px; height: 72px; border-radius: 50%; object-fit: cover;
   border: 3px solid var(--surface); box-shadow: 0 0 0 1px var(--border);
 }
+.avatar-btn[aria-pressed="true"] .avatar { box-shadow: 0 0 0 2px #f472b6; }
+
+/* ===== Kaori mode (easter egg) =====
+   Off by default so the page stays professional; clicking the avatar shows the owner's Kaori image drifting
+   on the right of the intro tile with falling petals. The "turn off" button is the pause control. */
+.kaori-layer {
+  position: absolute; inset: 0 0 0 auto; width: 44%; z-index: 0; pointer-events: none;
+  opacity: 0; transition: opacity .6s ease;
+  -webkit-mask-image: linear-gradient(to left, #000 45%, transparent);
+  mask-image: linear-gradient(to left, #000 45%, transparent);
+}
+.kaori-on .kaori-layer {
+  opacity: .24;
+  background: url("/assets/img/kaori-bg.jpg") center 20% / cover no-repeat;
+  animation: kaori-drift 9s ease-in-out infinite alternate;
+}
+:root[data-theme="dark"].kaori-on .kaori-layer { opacity: .2; }
+@keyframes kaori-drift {
+  from { transform: translate3d(0, 0, 0) scale(1.03); }
+  to { transform: translate3d(-14px, -10px, 0) scale(1.08); }
+}
+.petal {
+  position: absolute; top: -24px; width: 12px; height: 10px; border-radius: 70% 0 70% 0;
+  background: #f9a8d4; opacity: 0;
+}
+.kaori-on .petal { animation: petal-fall 9s linear infinite; }
+.petal:nth-child(1) { left: 12%; animation-delay: 0s; }
+.petal:nth-child(2) { left: 30%; animation-delay: 1.6s; animation-duration: 11s; }
+.petal:nth-child(3) { left: 48%; animation-delay: 3.1s; }
+.petal:nth-child(4) { left: 62%; animation-delay: .8s; animation-duration: 12s; }
+.petal:nth-child(5) { left: 76%; animation-delay: 4.4s; animation-duration: 10s; }
+.petal:nth-child(6) { left: 88%; animation-delay: 2.4s; }
+.petal:nth-child(7) { left: 40%; animation-delay: 5.6s; animation-duration: 13s; }
+@keyframes petal-fall {
+  0% { opacity: 0; transform: translate(0, 0) rotate(0deg); }
+  10% { opacity: .9; }
+  50% { transform: translate(-30px, 300px) rotate(160deg); }
+  90% { opacity: .9; }
+  100% { opacity: 0; transform: translate(-70px, 620px) rotate(320deg); }
+}
+.kaori-off {
+  margin-top: 18px; padding: 8px 14px; min-height: 44px; border: 1px solid #f9a8d4; border-radius: 10px;
+  background: var(--surface); color: var(--text); font-size: 14px; font-weight: 500; cursor: pointer;
+}
+.kaori-off:hover { border-color: #f472b6; }
+.kaori-off[hidden] { display: none; }
+@media (max-width: 640px) { .kaori-layer { width: 100%; } .kaori-on .kaori-layer { opacity: .14; } }
 /* Real availability status (contract ending), so the dot marks a state rather than decorating. */
 .eyebrow {
   display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px;
@@ -455,6 +506,7 @@ button { font: inherit; color: inherit; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .js .reveal-line::before, .js .timeline > li.reveal::before { transform: none; }
   *, *::before, *::after { animation: none !important; transition-duration: 0s !important; }
+  .petal { display: none; }
 }
 
 /* 404 page */

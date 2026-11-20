@@ -158,6 +158,19 @@
     });
   });
 
+  // Easter egg: the hero avatar toggles Kaori mode; it always starts off.
+  var kaoriBtn = document.querySelector('.avatar-btn');
+  var kaoriOff = document.querySelector('.kaori-off');
+  function setKaori(on) {
+    root.classList.toggle('kaori-on', on);
+    kaoriBtn.setAttribute('aria-pressed', String(on));
+    kaoriOff.hidden = !on;
+  }
+  if (kaoriBtn && kaoriOff) {
+    kaoriBtn.addEventListener('click', function () { setKaori(!root.classList.contains('kaori-on')); });
+    kaoriOff.addEventListener('click', function () { setKaori(false); kaoriBtn.focus(); });
+  }
+
   // Copy email.
   var copyBtn = document.querySelector('.copy-email');
   var status = document.querySelector('.copy-status');
