@@ -266,6 +266,8 @@ button { font: inherit; color: inherit; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: #16a34a; }
 .hero h1 { font-size: clamp(2rem, 4.2vw, 3.1rem); font-weight: 800; max-width: 20ch; }
 .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* One accent in the headline: the role the page is about. */
+.accent { color: var(--primary); }
 .lead { margin-top: 18px; color: var(--muted); font-size: 1.1rem; max-width: 60ch; }
 .lead strong { color: var(--text); }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }

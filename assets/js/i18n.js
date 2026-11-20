@@ -19,8 +19,8 @@
     'theme.aria': 'Toggle light/dark theme',
 
     'hero.badge': 'Open to projects &amp; collaboration',
-    'hero.title': 'I build <span class="grad">ERP and financial systems</span>, from the database to the screen.',
-    'hero.lead': 'Hi, I\'m <strong>Fahmi Ramadhani</strong>, a developer. Over the last five years I have worked on ERP systems, mobile apps, and financial platforms, from Laravel and MySQL to Go microservices, PostgreSQL, and Nuxt.',
+    'hero.title': 'A <span class="accent">problem solver</span> for slow backends and large data.',
+    'hero.lead': 'Hi, I\'m <strong>Fahmi Ramadhani</strong>, a developer. Over the last five years I have worked on ERP systems, mobile apps, and financial platforms, from Laravel and MySQL to Go microservices, PostgreSQL, and Nuxt. The stuck parts usually land on my desk: slow imports, heavy queries, and bugs that are hard to trace.',
     'hero.cta.projects': 'View projects',
     'hero.cta.cv': 'Download CV',
     'hero.social': 'Social links',
@@ -33,12 +33,12 @@
     'stats.years': 'Years of experience',
 
     'about.kicker': 'About',
-    'about.title': 'Full-stack, from the database to the screen.',
+    'about.title': 'Five years, from Laravel to Go microservices.',
     'about.p1': 'I started as a Full-Stack Developer in 2021 with Laravel, Bootstrap, jQuery, and MySQL. Over time I kept getting the heavier parts: slow summary reports, large data imports and exports, and ERP modules that all depend on each other. I also built a mobile app with Flutter along the way.',
     'about.p2': 'Since 2025 most of my time has gone into a large financial platform: from its Laravel version to its new version built on Go microservices and Nuxt, including the import engine, workflows, reporting, and the AI assistant. In between came other projects: a backend API, an admin panel, a Go boilerplate, and a Kafka integration. Outside the code I draw flowcharts, lead modules, and talk to clients directly.',
     'about.v1': '<strong>Communication.</strong> Turning client needs into flowcharts, then into features.',
     'about.v2': '<strong>Leadership.</strong> Owning ERP modules and giving the team technical direction.',
-    'about.v3': '<strong>Problem-solving.</strong> Digging into bugs and slow queries until the cause turns up.',
+    'about.v3': '<strong>Problem-solving.</strong> I dig into slow imports, heavy queries, and hard-to-trace bugs until the root cause turns up, then check the result against real data.',
 
     'skills.kicker': 'Skills',
     'skills.title': 'The tools I use every day.',
