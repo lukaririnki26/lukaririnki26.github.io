@@ -30,7 +30,6 @@
     'loc.region': 'East Java',
     'loc.note': 'On-site or remote',
     'stats.years': 'Years of experience',
-    'stats.services': 'Go services worked on',
 
     'about.kicker': 'About',
     'about.title': 'Full-stack, from the database to the screen.',
