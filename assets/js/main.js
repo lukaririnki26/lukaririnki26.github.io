@@ -152,6 +152,8 @@
         p.hidden = !(f === 'all' || cats.indexOf(f) !== -1);
         if (!p.hidden) p.classList.add('is-visible', 'reveal-done');
       });
+      // A filtered subset no longer fills the mosaic, so fall back to a plain two-column grid.
+      projectGrid.classList.toggle('is-filtered', f !== 'all');
       projectGrid.classList.add('is-filtering');
     });
   });
