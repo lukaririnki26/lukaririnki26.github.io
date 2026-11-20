@@ -229,13 +229,20 @@ button { font: inherit; color: inherit; }
   background: #f9a8d4; opacity: 0;
 }
 .kaori-on .petal { animation: petal-fall 9s linear infinite; }
-.petal:nth-child(1) { left: 12%; animation-delay: 0s; }
-.petal:nth-child(2) { left: 30%; animation-delay: 1.6s; animation-duration: 11s; }
-.petal:nth-child(3) { left: 48%; animation-delay: 3.1s; }
-.petal:nth-child(4) { left: 62%; animation-delay: .8s; animation-duration: 12s; }
-.petal:nth-child(5) { left: 76%; animation-delay: 4.4s; animation-duration: 10s; }
-.petal:nth-child(6) { left: 88%; animation-delay: 2.4s; }
-.petal:nth-child(7) { left: 40%; animation-delay: 5.6s; animation-duration: 13s; }
+.petal:nth-child(1) { left: 6%; animation-delay: 0s; animation-duration: 9s; scale: 1; }
+.petal:nth-child(2) { left: 14%; animation-delay: 3.8s; animation-duration: 12s; scale: 0.8; }
+.petal:nth-child(3) { left: 22%; animation-delay: 1.6s; animation-duration: 11s; scale: 1.1; }
+.petal:nth-child(4) { left: 30%; animation-delay: 6.2s; animation-duration: 10s; scale: 0.9; }
+.petal:nth-child(5) { left: 38%; animation-delay: 2.9s; animation-duration: 13s; scale: 1; }
+.petal:nth-child(6) { left: 46%; animation-delay: 0.7s; animation-duration: 9.5s; scale: 0.75; }
+.petal:nth-child(7) { left: 54%; animation-delay: 5.1s; animation-duration: 11.5s; scale: 1.15; }
+.petal:nth-child(8) { left: 62%; animation-delay: 1.9s; animation-duration: 10.5s; scale: 0.85; }
+.petal:nth-child(9) { left: 70%; animation-delay: 4.4s; animation-duration: 12.5s; scale: 1; }
+.petal:nth-child(10) { left: 78%; animation-delay: 0.3s; animation-duration: 9s; scale: 0.9; }
+.petal:nth-child(11) { left: 84%; animation-delay: 6.8s; animation-duration: 11s; scale: 1.2; }
+.petal:nth-child(12) { left: 90%; animation-delay: 2.4s; animation-duration: 13.5s; scale: 0.8; }
+.petal:nth-child(13) { left: 34%; animation-delay: 7.6s; animation-duration: 10s; scale: 0.95; }
+.petal:nth-child(14) { left: 66%; animation-delay: 8.4s; animation-duration: 12s; scale: 1.05; }
 @keyframes petal-fall {
   0% { opacity: 0; transform: translate(0, 0) rotate(0deg); }
   10% { opacity: .9; }
