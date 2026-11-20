@@ -56,7 +56,7 @@
     'skills.qa.d': 'Process flowcharts, requirement discussions with clients, reviews, and a pull-request based Git flow.',
 
     'projects.kicker': 'Selected Projects',
-    'projects.title': 'A few things I have built.',
+    'projects.title': 'Things I built on my own, and team projects I worked on.',
     'projects.filter': 'Filter projects',
     'projects.all': 'All',
     'p1.badge': 'Featured',
