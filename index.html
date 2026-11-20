@@ -250,7 +250,7 @@
       </div>
 
       <div class="projects">
-        <article class="project project-wide project-split project-featured reveal" data-category="backend data">
+        <article class="project project-wide project-split project-stats project-featured reveal" data-category="backend data">
           <div class="project-body">
             <div class="project-top">
               <span class="project-badge" data-i18n="p1.badge">Unggulan</span>
@@ -271,25 +271,6 @@
             <li data-i18n="p1.m3"><strong>Nuxt</strong> + PrimeVue</li>
           </ul>
         </article>
-        <article class="project reveal" data-category="data">
-          <div class="project-top">
-            <span class="project-badge">Data</span>
-            <span class="project-year">2026</span>
-          </div>
-          <h3 data-i18n="p3.t">Engine Import Excel/CSV Skala Besar</h3>
-          <p data-i18n="p3.d">
-            File sampai sekitar 1 GB dimuat dengan COPY ke tabel terpisah, diindeks, lalu dipasang sebagai partisi ke tabel utama, sehingga tabel yang sedang dipakai tidak terkunci.
-          </p>
-          <ul class="metrics">
-            <li data-i18n="p3.m1"><strong>1 juta</strong> baris &lt; 5 menit</li>
-            <li data-i18n="p3.m2"><strong>≈1 GB</strong> per file</li>
-            <li data-i18n="p3.m3"><strong>Tanpa</strong> mengunci tabel</li>
-          </ul>
-          <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>MinIO</li><li>2PC</li></ul>
-          <div class="project-links">
-            <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
-          </div>
-        </article>
         <article class="project reveal" data-category="backend web">
           <div class="project-top">
             <span class="project-badge">Backend</span>
@@ -305,6 +286,46 @@
             <li data-i18n="p2.m3"><strong>Laporan</strong> &amp; invoice</li>
           </ul>
           <ul class="tags"><li>PHP</li><li>Laravel</li><li>Vue</li><li>SQL</li></ul>
+          <div class="project-links">
+            <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
+          </div>
+        </article>
+        <article class="project project-wide project-split project-stats reveal" data-category="data">
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-badge">Data</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 data-i18n="p3.t">Engine Import Excel/CSV Skala Besar</h3>
+            <p data-i18n="p3.d">
+              Pengguna mengunggah Excel atau CSV sampai sekitar 1 GB. Setiap kolom dipetakan ke field tujuan lewat template, lalu tiap baris divalidasi: wajib isi, format, nilai pilihan, dan duplikat. Baris yang gagal dikembalikan sebagai file Excel dengan alasan di tiap baris, jadi pengguna tinggal memperbaiki dan mengunggah ulang. Data yang lolos dimuat dengan COPY ke tabel terpisah lalu dipasang sebagai partisi, sehingga tabel yang sedang dipakai tidak terkunci.
+            </p>
+            <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>MinIO</li><li>2PC</li></ul>
+            <div class="project-links">
+              <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
+            </div>
+          </div>
+          <ul class="metrics">
+            <li data-i18n="p3.m1"><strong>1 juta</strong> baris &lt; 5 menit</li>
+            <li data-i18n="p3.m2"><strong>Validasi</strong> per baris</li>
+            <li data-i18n="p3.m3"><strong>Excel</strong> berisi baris gagal</li>
+          </ul>
+        </article>
+        <article class="project reveal" data-category="ai">
+          <div class="project-top">
+            <span class="project-badge">AI</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3 data-i18n="p4.t">Asisten AI di Dalam Aplikasi</h3>
+          <p data-i18n="p4.d">
+            Asisten chat yang menjawab dari dokumen panduan (RAG) dan data aplikasi, dengan akses per role dan data pribadi yang tidak pernah dikirim ke model.
+          </p>
+          <ul class="metrics">
+            <li data-i18n="p4.m1"><strong>RAG</strong> dengan pgvector</li>
+            <li data-i18n="p4.m2"><strong>Akses</strong> per role</li>
+            <li data-i18n="p4.m3"><strong>Data pribadi</strong> tersaring</li>
+          </ul>
+          <ul class="tags"><li>Go</li><li>LLM API</li><li>pgvector</li><li>RAG</li></ul>
           <div class="project-links">
             <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
           </div>
@@ -328,7 +349,23 @@
           </div>
           <div class="project-shot"><img src="/assets/img/smart-filler-demo.jpg" width="1040" height="872" loading="lazy" alt="Formulir pendaftaran yang diisi otomatis oleh Smart Filler dengan data sintetis" data-i18n-attr="alt:p6.shot"></div>
         </article>
-        <article class="project project-wide project-split reveal" data-category="backend oss">
+        <article class="project project-span-md reveal" data-category="backend data web">
+          <div class="project-top">
+            <span class="project-badge">ERP</span>
+            <span class="project-year">2021–2025</span>
+          </div>
+          <h3 data-i18n="p5.t">Modul ERP, Laporan, dan Aplikasi Mobile</h3>
+          <p data-i18n="p5.d">
+            Pengembangan modul ERP untuk klien, termasuk sebagai project leader. Laporan ringkasan dipercepat dengan
+            MongoDB, export dan import data besar dipindah ke Python Flask dengan antrean, dan aplikasi mobile
+            dibangun dengan Flutter di atas API Laravel.
+          </p>
+          <ul class="tags"><li>Laravel</li><li>MySQL</li><li>MongoDB</li><li>Flask</li><li>Flutter</li></ul>
+          <div class="project-links">
+            <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
+          </div>
+        </article>
+        <article class="project project-full project-split reveal" data-category="backend oss">
           <div class="project-body">
             <div class="project-top">
               <span class="project-badge">Open Source</span>
@@ -352,41 +389,6 @@ internal/modules/
 ├── master/
 ├── system/
 └── transaction/</code></pre>
-        </article>
-        <article class="project reveal" data-category="ai">
-          <div class="project-top">
-            <span class="project-badge">AI</span>
-            <span class="project-year">2026</span>
-          </div>
-          <h3 data-i18n="p4.t">Asisten AI di Dalam Aplikasi</h3>
-          <p data-i18n="p4.d">
-            Asisten chat yang menjawab dari dokumen panduan (RAG) dan data aplikasi, dengan akses per role dan data pribadi yang tidak pernah dikirim ke model.
-          </p>
-          <ul class="metrics">
-            <li data-i18n="p4.m1"><strong>RAG</strong> dengan pgvector</li>
-            <li data-i18n="p4.m2"><strong>Akses</strong> per role</li>
-            <li data-i18n="p4.m3"><strong>Data pribadi</strong> tersaring</li>
-          </ul>
-          <ul class="tags"><li>Go</li><li>LLM API</li><li>pgvector</li><li>RAG</li></ul>
-          <div class="project-links">
-            <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
-          </div>
-        </article>
-        <article class="project project-full reveal" data-category="backend data web">
-          <div class="project-top">
-            <span class="project-badge">ERP</span>
-            <span class="project-year">2021–2025</span>
-          </div>
-          <h3 data-i18n="p5.t">Modul ERP, Laporan, dan Aplikasi Mobile</h3>
-          <p data-i18n="p5.d">
-            Pengembangan modul ERP untuk klien, termasuk sebagai project leader. Laporan ringkasan dipercepat dengan
-            MongoDB, export dan import data besar dipindah ke Python Flask dengan antrean, dan aplikasi mobile
-            dibangun dengan Flutter di atas API Laravel.
-          </p>
-          <ul class="tags"><li>Laravel</li><li>MySQL</li><li>MongoDB</li><li>Flask</li><li>Flutter</li></ul>
-          <div class="project-links">
-            <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
-          </div>
         </article>
       </div>
     </section>
