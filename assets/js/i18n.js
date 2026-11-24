@@ -88,6 +88,7 @@
     'p6.shot': 'A registration form filled in automatically by Smart Filler with synthetic data',
     'link.discuss': 'Let\'s talk →',
     'link.github': 'View on GitHub →',
+    'link.cws': 'Install from the Chrome Web Store →',
 
     'exp.kicker': 'Experience',
     'exp.title': 'Career journey.',
