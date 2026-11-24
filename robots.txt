@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lukaririnki26.github.io/sitemap.xml
+Sitemap: https://fahmi-ramadhani.vercel.app/sitemap.xml

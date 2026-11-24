@@ -19,7 +19,7 @@
     'theme.aria': 'Toggle light/dark theme',
 
     'hero.badge': 'Open to projects &amp; collaboration',
-    'hero.title': 'A <span class="accent">problem solver</span> for slow backends and large data.',
+    'hero.title': 'A developer who enjoys <span class="accent">untangling hard problems</span>.',
     'hero.lead': 'Hi, I\'m <strong>Fahmi Ramadhani</strong>, a developer. Over the last five years I have worked on ERP systems, mobile apps, and financial platforms, from Laravel and MySQL to Go microservices, PostgreSQL, and Nuxt. The stuck parts usually land on my desk: slow imports, heavy queries, and bugs that are hard to trace.',
     'hero.cta.projects': 'View projects',
     'hero.cta.cv': 'Download CV',
@@ -36,6 +36,8 @@
     'about.title': 'Five years, from Laravel to Go microservices.',
     'about.p1': 'I started as a Full-Stack Developer in 2021 with Laravel, Bootstrap, jQuery, and MySQL. Over time I kept getting the heavier parts: slow summary reports, large data imports and exports, and ERP modules that all depend on each other. I also built a mobile app with Flutter along the way.',
     'about.p2': 'Since 2025 most of my time has gone into a large financial platform: from its Laravel version to its new version built on Go microservices and Nuxt, including the import engine, workflows, reporting, and the AI assistant. In between came other projects: a backend API, an admin panel, and a Kafka integration. Outside the code I draw flowcharts, lead modules, and talk to clients directly.',
+    'about.photo.alt': 'Fahmi Ramadhani smiling and giving a peace sign in front of an event backdrop',
+    'about.photo.cap': 'At a company event in Semarang.',
     'about.v1': '<strong>Communication.</strong> Turning client needs into flowcharts, then into features.',
     'about.v2': '<strong>Leadership.</strong> Owning ERP modules and giving the team technical direction.',
     'about.v3': '<strong>Problem-solving.</strong> I dig into slow imports, heavy queries, and hard-to-trace bugs until the root cause turns up, then check the result against real data.',
@@ -89,7 +91,7 @@
 
     'exp.kicker': 'Experience',
     'exp.title': 'Career journey.',
-    'exp.0.when': 'Aug 2025 – Present',
+    'exp.0.when': 'Aug 2025 – Nov 2026',
     'exp.0.t': 'Backend Developer (Contract) · <span>PT Dynamic Talenta Navigator</span>',
     'exp.0.d': 'Semarang, on-site. Several client and internal projects, with a financial platform as the main one.',
     'exp.0.a': 'A financial platform from its Laravel version to a Go and Nuxt microservice version, including an import engine that loads 1 million rows in under 5 minutes and an AI assistant.',
@@ -115,7 +117,7 @@
     'exp.3.t': 'Desktop Programmer (Internship) · <span>VEDC Malang</span>',
     'exp.3.d': 'Built a Delphi desktop app to support civil servants\' work, and helped run training sessions.',
     'edu.title': 'Education',
-    'exp.4.d': '· Vocational high school, Pasuruan, East Java',
+    'exp.4.d': '· Vocational high school, Software Engineering, Pasuruan, East Java',
 
     'contact.kicker': 'Contact',
     'contact.title': 'Want to talk about work?',

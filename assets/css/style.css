@@ -316,11 +316,21 @@ button { font: inherit; color: inherit; }
 .section h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); font-weight: 800; }
 
 /* About */
-.about { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 48px; color: var(--muted); font-size: 1.05rem; }
-.values { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 12px; }
+.about { display: grid; grid-template-columns: minmax(220px, 300px) 1fr; gap: 24px 48px; align-items: start; color: var(--muted); font-size: 1.05rem; }
+/* The photo runs down the left beside both the story and the values. */
+.about-photo { grid-row: span 2; margin: 0; }
+.about-photo img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+.about-photo figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
+.about-text { display: grid; gap: 16px; }
+.values { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 4px; }
 .values li { padding: 18px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); font-size: 15px; }
 .values strong { display: block; color: var(--text); margin-bottom: 4px; }
-@media (max-width: 820px) { .about, .values { grid-template-columns: 1fr; } }
+@media (max-width: 820px) {
+  .about { grid-template-columns: 1fr; }
+  .about-photo { grid-row: auto; max-width: 360px; }
+  /* A full-length 2:3 shot fills a whole phone screen; frame head to waist instead. */
+  .about-photo img { aspect-ratio: 4 / 5; object-position: 50% 12%; }
+}
 
 /* Skills */
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
