@@ -5,13 +5,11 @@
     'js.copy.manual': 'Salin manual: ' };
   function t(key) { return (window.i18n && window.i18n.t(key)) || FALLBACK[key]; }
 
-  // Theme: follow the system setting until the visitor picks one.
+  // Theme: light by default; dark only once the visitor picks it.
   var themeBtn = document.querySelector('.theme-toggle');
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function currentTheme() {
-    var set = root.getAttribute('data-theme');
-    if (set) return set;
-    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   }
   if (themeBtn) {
     themeBtn.addEventListener('click', function () {
