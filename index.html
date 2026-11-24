@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261124e">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261124f">
 
   <script>
     // Apply theme and language before first paint to avoid a flash.
@@ -500,7 +500,44 @@
     </div>
   </footer>
 
-  <script src="/assets/js/i18n.js?v=20261124e" defer></script>
-  <script src="/assets/js/main.js?v=20261124e" defer></script>
+  <!-- Floating dancing buddy: decorative, starts hidden and main.js reveals it unless the visitor closed it. -->
+  <div class="buddy" hidden>
+    <svg viewBox="0 0 120 150" aria-hidden="true" focusable="false">
+      <ellipse class="b-shadow" cx="60" cy="143" rx="24" ry="4"/>
+      <g class="b-dance">
+        <path class="b-hair b-hairback" d="M32 62C28 78 32 88 30 94C40 98 50 94 60 96C70 94 80 98 90 94C88 88 92 78 88 62C88 26 32 26 32 62Z"/>
+        <g class="b-leg b-leg-l"><rect class="b-skin" x="51" y="112" width="7" height="24" rx="3.5"/><rect class="b-shoe" x="47.5" y="133" width="12" height="6.5" rx="3.2"/></g>
+        <g class="b-leg b-leg-r"><rect class="b-skin" x="62" y="112" width="7" height="24" rx="3.5"/><rect class="b-shoe" x="60.5" y="133" width="12" height="6.5" rx="3.2"/></g>
+        <path class="b-shorts" d="M44 105H76L78 117H62.5L60 112L57.5 117H42Z"/>
+        <g class="b-arm b-arm-l"><path class="b-sleeve" d="M48 93L36 80"/><circle class="b-skin" cx="35" cy="79" r="3.8"/></g>
+        <g class="b-arm b-arm-r"><path class="b-sleeve" d="M72 93L84 80"/><circle class="b-skin" cx="85" cy="79" r="3.8"/></g>
+        <path class="b-hoodie" d="M46 88Q60 84 74 88L78 108H42Z"/>
+        <path class="b-hoodie-dark" d="M50 88Q60 97 70 88Q60 92 50 88Z"/>
+        <rect class="b-hoodie-dark" x="52" y="100" width="16" height="6" rx="3"/>
+        <path class="b-string" d="M56 92.5L55.4 99M64 92.5L64.6 99"/>
+        <g class="b-head">
+          <circle class="b-hair" cx="60" cy="30" r="8"/>
+          <rect class="b-tie" x="54" y="35" width="12" height="3.4" rx="1.7"/>
+          <ellipse class="b-skin" cx="60" cy="61" rx="26" ry="24"/>
+          <g class="b-eye"><ellipse class="b-iris" cx="50" cy="65" rx="4" ry="5"/><circle class="b-shine" cx="51.3" cy="63.2" r="1.5"/></g>
+          <g class="b-eye"><ellipse class="b-iris" cx="70" cy="65" rx="4" ry="5"/><circle class="b-shine" cx="71.3" cy="63.2" r="1.5"/></g>
+          <ellipse class="b-blush" cx="44" cy="72.5" rx="3.6" ry="2"/>
+          <ellipse class="b-blush" cx="76" cy="72.5" rx="3.6" ry="2"/>
+          <path class="b-mouth" d="M56 74Q60 79 64 74Q60 76 56 74Z"/>
+          <path class="b-hair" d="M33 62C31 27 89 27 87 62C84 54 80 50 76 49C72 52 66 52 62 49C58 52 50 52 46 49C40 50 36 54 33 62Z"/>
+          <path class="b-hair" d="M34 58C31 70 34 82 32 90C38 86 40 76 39 62Z"/>
+          <path class="b-hair" d="M86 58C89 70 86 82 88 90C82 86 80 76 81 62Z"/>
+        </g>
+      </g>
+      <g transform="translate(98 44)"><g class="b-note"><ellipse cx="0" cy="0" rx="3.6" ry="2.7" transform="rotate(-20)"/><rect x="2.3" y="-15" width="1.6" height="15"/><path d="M3.9-15Q9-13 9-7Q8-11 3.9-12Z"/></g></g>
+      <g transform="translate(18 52)"><g class="b-note b-note-2"><ellipse cx="0" cy="0" rx="3.6" ry="2.7" transform="rotate(-20)"/><rect x="2.3" y="-15" width="1.6" height="15"/><path d="M3.9-15Q9-13 9-7Q8-11 3.9-12Z"/></g></g>
+    </svg>
+    <button class="buddy-close" type="button" aria-label="Sembunyikan karakter" data-i18n-attr="aria-label:buddy.close">
+      <span><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 3l6 6M9 3l-6 6"/></svg></span>
+    </button>
+  </div>
+
+  <script src="/assets/js/i18n.js?v=20261124f" defer></script>
+  <script src="/assets/js/main.js?v=20261124f" defer></script>
 </body>
 </html>

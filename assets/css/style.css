@@ -496,6 +496,75 @@ button { font: inherit; color: inherit; }
   .petal { display: none; }
 }
 
+/* ===== Floating buddy =====
+   A small original character dancing in the bottom-right corner. Clicks pass through it except on the close
+   button; the global reduced-motion rule freezes it into a still pose. */
+.buddy { position: fixed; right: 16px; bottom: 12px; z-index: 40; width: 112px; pointer-events: none; }
+.buddy[hidden] { display: none; }
+.buddy > svg { display: block; width: 100%; height: auto; overflow: visible; }
+.buddy-close {
+  position: absolute; top: -8px; right: -10px; width: 44px; height: 44px; padding: 0; border: 0;
+  display: grid; place-items: center; background: transparent; cursor: pointer; pointer-events: auto;
+}
+.buddy-close span {
+  display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); color: var(--muted);
+}
+.buddy-close svg { width: 10px; height: 10px; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; fill: none; }
+.buddy-close:hover span { color: var(--text); border-color: var(--subtle); }
+.buddy-close:focus-visible { outline: none; }
+.buddy-close:focus-visible span { outline: 2px solid var(--primary); outline-offset: 2px; }
+/* Keep "back to top" clear of the buddy once the page is scrolled to the end. */
+.has-buddy .footer-inner { padding-right: 120px; }
+
+.buddy .b-shadow { fill: rgb(15 23 42 / .16); transform-origin: 60px 143px; animation: b-shadow 1.2s ease-in-out infinite; }
+.buddy .b-hair { fill: #4a2f27; }
+.buddy .b-skin { fill: #ffe4d4; }
+.buddy .b-shoe { fill: #fff; stroke: #cbd5e1; stroke-width: 1; }
+.buddy .b-shorts { fill: #334155; }
+.buddy .b-hoodie { fill: #6366f1; }
+.buddy .b-hoodie-dark { fill: #4f46e5; }
+.buddy .b-sleeve { stroke: #6366f1; stroke-width: 7; stroke-linecap: round; fill: none; }
+.buddy .b-string { stroke: #e0e7ff; stroke-width: 1.2; stroke-linecap: round; fill: none; }
+.buddy .b-tie { fill: #f472b6; }
+.buddy .b-iris { fill: #5b3a29; }
+.buddy .b-shine { fill: #fff; }
+.buddy .b-blush { fill: #fb7185; opacity: .45; }
+.buddy .b-mouth { fill: #db2777; }
+.buddy .b-note { fill: var(--primary); opacity: 0; animation: b-note 2.4s linear infinite; }
+.buddy .b-note-2 { fill: #f472b6; animation-delay: 1.2s; }
+:root[data-theme="dark"] .buddy .b-shadow { fill: rgb(0 0 0 / .4); }
+
+.buddy .b-dance { transform-origin: 60px 140px; animation: b-hop 1.2s ease-in-out infinite; }
+.buddy .b-hairback { transform-origin: 60px 40px; animation: b-sway 1.2s ease-in-out -.15s infinite; }
+.buddy .b-head { transform-origin: 60px 86px; animation: b-tilt 1.2s ease-in-out infinite; }
+.buddy .b-arm-l { transform-origin: 48px 93px; animation: b-wave 1.2s ease-in-out infinite; }
+.buddy .b-arm-r { transform-origin: 72px 93px; animation: b-wave 1.2s ease-in-out infinite; }
+.buddy .b-leg-l { animation: b-step 1.2s ease-in-out infinite; }
+.buddy .b-leg-r { animation: b-step 1.2s ease-in-out -.6s infinite; }
+.buddy .b-eye { transform-box: fill-box; transform-origin: center; animation: b-blink 3.6s infinite; }
+@keyframes b-hop {
+  0%, 100% { transform: translateY(0) rotate(-4deg); }
+  25%, 75% { transform: translateY(-6px) rotate(0deg); }
+  50% { transform: translateY(0) rotate(4deg); }
+}
+@keyframes b-shadow { 0%, 50%, 100% { transform: scale(1); } 25%, 75% { transform: scale(.78); } }
+@keyframes b-sway { 0%, 100% { transform: rotate(3deg); } 50% { transform: rotate(-3deg); } }
+@keyframes b-tilt { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
+@keyframes b-wave { 0%, 100% { transform: rotate(-28deg); } 50% { transform: rotate(28deg); } }
+@keyframes b-step { 0%, 50%, 100% { transform: translateY(0); } 25% { transform: translateY(-3px); } }
+@keyframes b-blink { 0%, 90%, 100% { transform: scaleY(1); } 94% { transform: scaleY(.1); } }
+@keyframes b-note {
+  0% { opacity: 0; transform: translate(0, 6px); }
+  20% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-6px, -24px); }
+}
+@media (max-width: 640px) {
+  .buddy { width: 84px; right: 8px; bottom: 6px; }
+  .has-buddy .footer-inner { padding-right: 88px; }
+}
+@media print { .buddy { display: none; } }
+
 /* 404 page */
 .notfound { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 24px; }
 .notfound h1 { font-size: clamp(4rem, 14vw, 8rem); font-weight: 800; }

@@ -159,7 +159,24 @@
   // Easter egg: the hero avatar toggles Kaori mode; it always starts off.
   var kaoriBtn = document.querySelector('.avatar-btn');
   var kaoriOff = document.querySelector('.kaori-off');
+  // Floating buddy: shown unless this visitor closed it; turning Kaori mode on brings it back.
+  var buddy = document.querySelector('.buddy');
+  function setBuddy(show) {
+    if (!buddy) return;
+    buddy.hidden = !show;
+    root.classList.toggle('has-buddy', show);
+    try { show ? localStorage.removeItem('buddy') : localStorage.setItem('buddy', 'off'); } catch (e) {}
+  }
+  if (buddy) {
+    var buddyOff = false;
+    try { buddyOff = localStorage.getItem('buddy') === 'off'; } catch (e) {}
+    buddy.hidden = buddyOff;
+    root.classList.toggle('has-buddy', !buddyOff);
+    buddy.querySelector('.buddy-close').addEventListener('click', function () { setBuddy(false); });
+  }
+
   function setKaori(on) {
+    if (on) setBuddy(true);
     root.classList.toggle('kaori-on', on);
     kaoriBtn.setAttribute('aria-pressed', String(on));
     kaoriOff.hidden = !on;

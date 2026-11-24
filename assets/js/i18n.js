@@ -129,6 +129,7 @@
     'contact.copy': 'Copy',
 
     'footer.top': 'Back to top ↑',
+    'buddy.close': 'Hide the character',
 
     // Dynamic strings used by main.js
     'js.menu.open': 'Open menu',
