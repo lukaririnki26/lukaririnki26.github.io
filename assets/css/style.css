@@ -514,12 +514,15 @@ button { font: inherit; color: inherit; }
 .buddy .b-shadow { fill: rgb(15 23 42 / .16); transform-origin: 60px 143px; animation: b-shadow 1.2s ease-in-out infinite; }
 .buddy .b-hair { fill: #4a2f27; }
 .buddy .b-skin { fill: #ffe4d4; }
-.buddy .b-shoe { fill: #fff; stroke: #cbd5e1; stroke-width: 1; }
-.buddy .b-shorts { fill: #334155; }
-.buddy .b-hoodie { fill: #6366f1; }
-.buddy .b-hoodie-dark { fill: #4f46e5; }
-.buddy .b-sleeve { stroke: #6366f1; stroke-width: 7; stroke-linecap: round; fill: none; }
-.buddy .b-string { stroke: #e0e7ff; stroke-width: 1.2; stroke-linecap: round; fill: none; }
+.buddy .b-shoe { fill: #6b3f24; }
+.buddy .b-sock { fill: #f8fafc; }
+.buddy .b-skirt { fill: #1e3a5f; }
+.buddy .b-pleat { stroke: #142a47; stroke-width: 1; fill: none; }
+.buddy .b-top { fill: #1e3a5f; }
+.buddy .b-dickey { fill: #f8fafc; }
+.buddy .b-collar { fill: #27477a; stroke: #f8fafc; stroke-width: .9; stroke-linejoin: round; }
+.buddy .b-scarf { fill: #dc2626; }
+.buddy .b-sleeve { stroke: #1e3a5f; stroke-width: 7; stroke-linecap: round; fill: none; }
 .buddy .b-tie { fill: #f472b6; }
 .buddy .b-iris { fill: #5b3a29; }
 .buddy .b-shine { fill: #fff; }
