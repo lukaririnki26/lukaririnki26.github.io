@@ -159,24 +159,55 @@
   // Easter egg: the hero avatar toggles Kaori mode; it always starts off.
   var kaoriBtn = document.querySelector('.avatar-btn');
   var kaoriOff = document.querySelector('.kaori-off');
-  // Floating buddy: shown unless this visitor closed it; turning Kaori mode on brings it back.
+  // Floating buddy: drag it anywhere; the spot is kept as a fraction of the viewport so it survives resizes.
   var buddy = document.querySelector('.buddy');
-  function setBuddy(show) {
-    if (!buddy) return;
-    buddy.hidden = !show;
-    root.classList.toggle('has-buddy', show);
-    try { show ? localStorage.removeItem('buddy') : localStorage.setItem('buddy', 'off'); } catch (e) {}
-  }
   if (buddy) {
-    var buddyOff = false;
-    try { buddyOff = localStorage.getItem('buddy') === 'off'; } catch (e) {}
-    buddy.hidden = buddyOff;
-    root.classList.toggle('has-buddy', !buddyOff);
-    buddy.querySelector('.buddy-close').addEventListener('click', function () { setBuddy(false); });
+    var spot = null;
+    var grab = null;
+    function place(x, y) {
+      var maxX = Math.max(0, window.innerWidth - buddy.offsetWidth);
+      var maxY = Math.max(0, window.innerHeight - buddy.offsetHeight);
+      x = Math.min(Math.max(0, x), maxX);
+      y = Math.min(Math.max(0, y), maxY);
+      buddy.style.left = x + 'px';
+      buddy.style.top = y + 'px';
+      buddy.style.right = 'auto';
+      buddy.style.bottom = 'auto';
+      spot = [maxX ? x / maxX : 1, maxY ? y / maxY : 1];
+    }
+    function placeSpot() {
+      if (!spot) return;
+      place(spot[0] * (window.innerWidth - buddy.offsetWidth), spot[1] * (window.innerHeight - buddy.offsetHeight));
+    }
+    try {
+      var saved = JSON.parse(localStorage.getItem('buddy-spot'));
+      if (saved && saved.length === 2) { spot = saved; placeSpot(); }
+    } catch (e) {}
+    buddy.addEventListener('pointerdown', function (e) {
+      if (e.button !== 0) return;
+      var r = buddy.getBoundingClientRect();
+      grab = { dx: e.clientX - r.left, dy: e.clientY - r.top };
+      buddy.setPointerCapture(e.pointerId);
+      buddy.classList.add('is-dragging');
+      e.preventDefault();
+    });
+    buddy.addEventListener('pointermove', function (e) {
+      if (grab) place(e.clientX - grab.dx, e.clientY - grab.dy);
+    });
+    function drop() {
+      if (!grab) return;
+      grab = null;
+      buddy.classList.remove('is-dragging');
+      try { localStorage.setItem('buddy-spot', JSON.stringify(spot)); } catch (e) {}
+    }
+    buddy.addEventListener('pointerup', drop);
+    buddy.addEventListener('pointercancel', drop);
+    window.addEventListener('resize', placeSpot);
+    // Some browsers (and device emulators) resize the layout without a resize event; watch the root box too.
+    if ('ResizeObserver' in window) new ResizeObserver(placeSpot).observe(document.documentElement);
   }
 
   function setKaori(on) {
-    if (on) setBuddy(true);
     root.classList.toggle('kaori-on', on);
     kaoriBtn.setAttribute('aria-pressed', String(on));
     kaoriOff.hidden = !on;

@@ -497,25 +497,19 @@ button { font: inherit; color: inherit; }
 }
 
 /* ===== Floating buddy =====
-   A small original character dancing in the bottom-right corner. Clicks pass through it except on the close
-   button; the global reduced-motion rule freezes it into a still pose. */
-.buddy { position: fixed; right: 16px; bottom: 12px; z-index: 40; width: 112px; pointer-events: none; }
-.buddy[hidden] { display: none; }
+   A small original character dancing in the bottom-right corner. Visitors can drag it anywhere (main.js);
+   the global reduced-motion rule freezes it into a still pose. */
+.buddy {
+  position: fixed; right: 16px; bottom: 12px; z-index: 40; width: 112px;
+  cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
+}
+.buddy.is-dragging { cursor: grabbing; }
 .buddy > svg { display: block; width: 100%; height: auto; overflow: visible; }
-.buddy-close {
-  position: absolute; top: -8px; right: -10px; width: 44px; height: 44px; padding: 0; border: 0;
-  display: grid; place-items: center; background: transparent; cursor: pointer; pointer-events: auto;
-}
-.buddy-close span {
-  display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
-  background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); color: var(--muted);
-}
-.buddy-close svg { width: 10px; height: 10px; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; fill: none; }
-.buddy-close:hover span { color: var(--text); border-color: var(--subtle); }
-.buddy-close:focus-visible { outline: none; }
-.buddy-close:focus-visible span { outline: 2px solid var(--primary); outline-offset: 2px; }
-/* Keep "back to top" clear of the buddy once the page is scrolled to the end. */
-.has-buddy .footer-inner { padding-right: 120px; }
+/* Danced faster while held. */
+.buddy.is-dragging .b-dance, .buddy.is-dragging .b-shadow, .buddy.is-dragging .b-head,
+.buddy.is-dragging .b-arm, .buddy.is-dragging .b-leg, .buddy.is-dragging .b-hairback { animation-duration: .6s; }
+/* Keep "back to top" clear of the buddy's starting spot once the page is scrolled to the end. */
+.footer-inner { padding-right: 120px; }
 
 .buddy .b-shadow { fill: rgb(15 23 42 / .16); transform-origin: 60px 143px; animation: b-shadow 1.2s ease-in-out infinite; }
 .buddy .b-hair { fill: #4a2f27; }
@@ -561,7 +555,7 @@ button { font: inherit; color: inherit; }
 }
 @media (max-width: 640px) {
   .buddy { width: 84px; right: 8px; bottom: 6px; }
-  .has-buddy .footer-inner { padding-right: 88px; }
+  .footer-inner { padding-right: 88px; }
 }
 @media print { .buddy { display: none; } }
 
