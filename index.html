@@ -10,10 +10,10 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Fahmi Ramadhani | Developer">
-  <meta property="og:description" content="ERP, platform keuangan, dan backend dengan Laravel, Go, PostgreSQL, dan Nuxt.">
+  <meta property="og:description" content="ERP, financial platforms, and backends with Laravel, Go, PostgreSQL, and Nuxt.">
   <meta property="og:url" content="https://fahmi-ramadhani.vercel.app/">
-  <meta property="og:locale" content="id_ID">
-  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="id_ID">
   <meta property="og:image" content="https://fahmi-ramadhani.vercel.app/assets/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -37,7 +37,8 @@
         var t = localStorage.getItem('theme');
         if (t === 'light' || t === 'dark') root.setAttribute('data-theme', t);
         var l = localStorage.getItem('lang');
-        if (l !== 'id' && l !== 'en') l = /^id\b/i.test(navigator.language || '') ? 'id' : 'en';
+        // English by default; Indonesian only once the visitor picks it.
+        if (l !== 'id' && l !== 'en') l = 'en';
         if (l === 'en') {
           root.classList.add('i18n-pending');
           // Safety net: show text even if i18n.js fails to load.
