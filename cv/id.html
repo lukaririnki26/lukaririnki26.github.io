@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV - Fahmi Ramadhani - Backend Developer</title>
+<meta name="author" content="Fahmi Ramadhani">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<!--
+  Source of assets/cv-id.pdf (Bahasa Indonesia). ATS-friendly: single column, standard section headings, plain text only
+  (no tables or icons), static TrueType fonts (not Type 3), full URLs written out, plain hyphens in dates.
+  Rebuild: brave-browser --headless=new --no-pdf-header-footer --print-to-pdf=assets/cv-id.pdf cv/id.html
+  English version: cv/index.html -> assets/cv.pdf
+-->
+<style>
+  @page { size: A4; margin: 8mm 12mm; }
+  * { box-sizing: border-box; }
+  html { background: #e5e7eb; }
+  body {
+    max-width: 210mm; margin: 24px auto; padding: 11mm 12mm; background: #fff; color: #111827;
+    font: 8.75pt/1.32 Arial, "Liberation Sans", Helvetica, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  @media print { html { background: #fff; } body { margin: 0; padding: 0; max-width: none; } }
+  header {
+    display: flex; gap: 14px; align-items: center;
+    padding-bottom: 6px; border-bottom: 2px solid #3730a3;
+  }
+  header img { width: 22mm; height: 22mm; object-fit: cover; border-radius: 3mm; flex: none; }
+  h1 { margin: 0; font-size: 22pt; font-weight: 800; letter-spacing: -0.015em; line-height: 1.08; }
+  .headline { margin: 2px 0 0; font-size: 10.2pt; font-weight: 700; color: #3730a3; }
+  .status {
+    display: inline-block; margin: 3px 0 0; padding: 1px 7px; border-radius: 999px;
+    background: #eef2ff; color: #3730a3; font-size: 8.1pt; font-weight: 600;
+  }
+  .contact { margin: 4px 0 0; color: #374151; font-size: 8.3pt; line-height: 1.35; }
+  .contact a { color: inherit; text-decoration: none; }
+  h2 {
+    margin: 7px 0 3px; padding-bottom: 1.5px; border-bottom: 1.5px solid #a5b4fc;
+    color: #3730a3; font-size: 9.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: .07em;
+  }
+  p { margin: 0; }
+  strong { font-weight: 700; color: #111827; }
+  .job { margin-top: 4px; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .job-title { font-weight: 700; color: #111827; }
+  .org { color: #374151; }
+  .when { color: #3730a3; font-weight: 600; white-space: nowrap; font-size: 8.4pt; }
+  ul { margin: 1.5px 0 0; padding-left: 14px; }
+  li { margin: 0.8px 0; }
+  li::marker { color: #6366f1; }
+  .skills p { margin: 1.2px 0; }
+  .skills strong { color: #3730a3; }
+  .project { margin-top: 3.5px; break-inside: avoid; }
+  .project-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .project-title { font-weight: 700; color: #111827; }
+  .project-stack { color: #4b5563; font-size: 8.2pt; }
+  .project p { margin-top: 0.5px; }
+  .project-link { color: #3730a3; word-break: break-word; }
+  a { color: #3730a3; }
+  .education { margin-top: 4px; }
+</style>
+</head>
+<body>
+  <header>
+    <img src="photo.jpg" alt="Foto Fahmi Ramadhani">
+    <div>
+      <h1>Fahmi Ramadhani</h1>
+      <p class="headline">Backend Developer | Go · Laravel · PostgreSQL</p>
+      <p class="status">Terbuka untuk posisi full-time &amp; proyek freelance · bisa mulai segera</p>
+      <p class="contact">
+        Pasuruan, Jawa Timur, Indonesia (bersedia on-site atau remote) | +62 838 3417 5951 |
+        <a href="mailto:fahmiriottss@gmail.com">fahmiriottss@gmail.com</a>
+      </p>
+      <p class="contact">
+        <a href="https://fahmi-ramadhani.vercel.app/">fahmi-ramadhani.vercel.app</a> |
+        <a href="https://www.linkedin.com/in/fahmi-ramadhani-455428216/">linkedin.com/in/fahmi-ramadhani-455428216</a> |
+        <a href="https://github.com/lukaririnki26">github.com/lukaririnki26</a>
+      </p>
+    </div>
+  </header>
+
+  <h2>Ringkasan</h2>
+  <p>
+    Backend Developer dengan <strong>pengalaman 5+ tahun</strong> membangun sistem ERP, aplikasi mobile, dan platform
+    keuangan, mulai dari monolit Laravel dan MySQL sampai microservice Go, PostgreSQL, dan Nuxt. Kuat dalam optimasi
+    database, import data skala besar, API REST dan gRPC, CI/CD, serta monitoring produksi. Terbiasa memimpin modul,
+    merancang flowchart proses, dan berkomunikasi langsung dengan klien.
+  </p>
+
+  <h2>Keahlian Teknis</h2>
+  <div class="skills">
+    <p><strong>Backend:</strong> Go, PHP, Laravel, Python, Flask, REST API, gRPC, NATS, Kafka, Hono, Deno</p>
+    <p><strong>Database:</strong> PostgreSQL (partisi, indeks, query tuning, pgvector), MySQL, MongoDB, Redis</p>
+    <p><strong>Frontend &amp; Mobile:</strong> Vue.js, Nuxt, Angular, TypeScript, JavaScript, PrimeVue, Bootstrap, jQuery, Flutter</p>
+    <p><strong>DevOps:</strong> Docker, GitHub Actions, CI/CD, Caddy, Nginx, Grafana, Prometheus, Loki, Supabase, Firebase, MinIO, Git</p>
+    <p><strong>Soft Skills:</strong> Problem-solving, Komunikasi, Kepemimpinan, Kerja sama tim, Adaptif</p>
+  </div>
+
+  <h2>Pengalaman Kerja</h2>
+  <div class="job">
+    <div class="job-head">
+      <p><span class="job-title">Backend Developer (Kontrak)</span> <span class="org">- PT Dynamic Talenta Navigator, Semarang</span></p>
+      <p class="when">Agu 2025 - Nov 2026</p>
+    </div>
+    <ul>
+      <li>Membangun ulang platform keuangan berskala besar dari monolit Laravel menjadi microservice Go dengan frontend Nuxt; sebagian besar halaman, formulir, alur kerja, dan laporan bisa dikonfigurasi tanpa menulis kode baru.</li>
+      <li>Membangun engine import Excel/CSV (Go + PostgreSQL) untuk <strong>file ~1 GB</strong> dengan pemetaan kolom berbasis template, validasi per baris, dan laporan baris gagal dalam Excel; memuat <strong>1 juta baris di bawah 5 menit</strong> tanpa mengunci tabel yang sedang dipakai.</li>
+      <li>Membangun asisten AI di dalam aplikasi (RAG dengan pgvector, function calling) dengan akses per role; data pribadi tidak pernah dikirim ke model.</li>
+      <li>Membangun REST API dengan Hono di Deno + Supabase (login email/OAuth, OTP) beserta CI/CD, dan admin panel Nuxt + Firebase untuk aplikasi klien.</li>
+      <li>Mengintegrasikan Kafka (producer dan consumer) di backend Laravel; menyiapkan deploy Docker, CI GitHub Actions, dan monitoring Grafana/Prometheus/Loki di beberapa server.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head">
+      <p><span class="job-title">Backend Developer (Freelance)</span> <span class="org">- PT Dynamic Talenta Navigator, Remote</span></p>
+      <p class="when">Jul 2025 - Agu 2025</p>
+    </div>
+    <ul>
+      <li>Membangun platform keuangan dengan API Laravel dan frontend Angular.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head">
+      <p><span class="job-title">Senior Full-Stack Developer</span> <span class="org">- PT Lingkar Kreasi (Circle Creative), Bali &amp; Jakarta</span></p>
+      <p class="when">Sep 2023 - Feb 2025</p>
+    </div>
+    <ul>
+      <li>Mengembangkan dan mengoptimalkan modul ERP serta mengintegrasikan fitur baru ke sistem yang sudah berjalan, sekaligus memimpin beberapa modul sebagai project leader.</li>
+      <li>Mempercepat laporan ringkasan dengan MongoDB dan memindahkan import/export data besar ke Python Flask dengan sistem antrean.</li>
+      <li>Merancang flowchart proses bersama klien, memberi arahan teknis ke tim, dan membangun aplikasi mobile dengan Flutter di atas API Laravel.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head">
+      <p><span class="job-title">Full-Stack Developer</span> <span class="org">- PT Lingkar Kreasi (Circle Creative), Bandung &amp; Banten</span></p>
+      <p class="when">Jun 2021 - Sep 2023</p>
+    </div>
+    <ul>
+      <li>Membangun dan mengembangkan aplikasi web klien yang responsif dengan Laravel, Bootstrap, jQuery, dan MySQL.</li>
+      <li>Berdiskusi langsung dengan klien untuk membuat dan menyesuaikan aplikasi; bekerja sama lewat Git.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head">
+      <p><span class="job-title">Desktop Programmer (Magang)</span> <span class="org">- VEDC Malang, Malang</span></p>
+      <p class="when">Okt 2019 - Mar 2020</p>
+    </div>
+    <ul>
+      <li>Membuat aplikasi desktop Delphi untuk membantu kinerja ASN dan membantu pelaksanaan pelatihan.</li>
+    </ul>
+  </div>
+
+  <h2>Proyek Pilihan</h2>
+  <div class="project">
+    <div class="project-head">
+      <p><span class="project-title">Engine Import Excel/CSV Skala Besar</span> <span class="project-stack">- Go, PostgreSQL, MinIO, 2PC</span></p>
+      <p class="when">2026</p>
+    </div>
+    <p>Menangani unggahan hingga <strong>~1 GB</strong> dengan pemetaan kolom berbasis template, validasi per baris (wajib isi, format, nilai pilihan, duplikat), dan laporan baris gagal dalam Excel; memuat <strong>1 juta baris di bawah 5 menit</strong> lewat COPY ke partisi terpisah.</p>
+  </div>
+  <div class="project">
+    <div class="project-head">
+      <p><span class="project-title">Asisten AI di Dalam Aplikasi</span> <span class="project-stack">- Go, LLM API, pgvector, RAG</span></p>
+      <p class="when">2026</p>
+    </div>
+    <p>Asisten chat yang menjawab dari dokumen panduan dan data aplikasi, dengan akses per role dan data pribadi disaring sebelum dikirim ke model.</p>
+  </div>
+  <div class="project">
+    <div class="project-head">
+      <p><span class="project-title">Smart Filler</span> <span class="project-stack">- JavaScript, Chrome Extension</span></p>
+      <p class="when">2026</p>
+    </div>
+    <p>Ekstensi Chrome yang sudah terbit di Chrome Web Store untuk mengisi form dengan data uji realistis memakai autocomplete, label ARIA, dan teks di sekitarnya; mendukung React, Vue, Angular, PrimeVue, dan MUI, dengan data Indonesia (NIK, NPWP, nomor HP) dan Inggris.<br>
+      <a class="project-link" href="https://chromewebstore.google.com/detail/smart-filler/jpfkjcndijibfncajeenjbkoehdejpgc">chromewebstore.google.com/detail/smart-filler/jpfkjcndijibfncajeenjbkoehdejpgc</a></p>
+  </div>
+
+  <h2>Pendidikan</h2>
+  <div class="education">
+    <div class="job-head">
+      <p><strong>SMKN 1 Kota Pasuruan</strong> <span class="org">- Pasuruan, Jawa Timur</span></p>
+      <p class="when">2018 - 2020</p>
+    </div>
+    <p>SMK jurusan Rekayasa Perangkat Lunak</p>
+  </div>
+</body>
+</html>
