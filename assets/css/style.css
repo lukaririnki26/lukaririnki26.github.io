@@ -608,8 +608,8 @@ button { font: inherit; color: inherit; }
 
 /* Projects bento: the featured project and the one with a screenshot get the wide slots,
    so the mosaic follows how much each project has to show. */
-.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; grid-auto-flow: dense; }
-.project-wide { grid-column: span 2; }
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; grid-auto-flow: dense; }
+.project-wide { grid-column: 1 / -1; }
 @media (max-width: 960px) {
   .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   /* Two columns leave ERP without a partner, so it takes the full row here. */
@@ -659,13 +659,6 @@ button { font: inherit; color: inherit; }
   .project-split > .metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: auto; }
   .project-split > .metrics strong { font-size: 15px; }
 }
-.projects.is-filtered { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.projects.is-filtered .project-wide, .projects.is-filtered .project-span-md { grid-column: auto; }
-.projects.is-filtered .project-split { grid-template-columns: 1fr; gap: 18px; }
-.projects.is-filtered .project-split .project-shot { order: -1; height: 220px; min-height: 0; }
-.projects.is-filtered .project-split > .metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: auto; }
-.projects.is-filtered .project-split > .metrics strong { font-size: 15px; }
-@media (max-width: 680px) { .projects.is-filtered { grid-template-columns: 1fr; } }
 .project-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .5s ease; }
 :root[data-theme="dark"] .project-shot img { filter: brightness(.85); }
 .project:hover .project-shot img { transform: scale(1.025); }

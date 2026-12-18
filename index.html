@@ -250,8 +250,6 @@
         <button class="chip is-active" data-filter="all" aria-pressed="true" data-i18n="projects.all">Semua</button>
         <button class="chip" data-filter="backend" aria-pressed="false">Backend</button>
         <button class="chip" data-filter="data" aria-pressed="false">Data</button>
-        <button class="chip" data-filter="ai" aria-pressed="false">AI</button>
-        <button class="chip" data-filter="web" aria-pressed="false">Web</button>
         <button class="chip" data-filter="oss" aria-pressed="false">Open Source</button>
       </div>
 
@@ -262,9 +260,9 @@
               <span class="project-badge" data-i18n="p1.badge">Unggulan</span>
               <span class="project-year">2026</span>
             </div>
-            <h3 data-i18n="p1.t">Platform Keuangan Low-Code Semi-Microservice</h3>
+            <h3 data-i18n="p1.t">Platform Keuangan Low-Code</h3>
             <p data-i18n="p1.d">
-              Membangun ulang platform keuangan yang sudah berjalan menjadi satu aplikasi low-code di atas arsitektur semi-microservice Go + Nuxt. Auth, page, report, chart, workflow, dan notification builder disatukan sehingga tim bisa menyusun halaman, formulir, alur kerja, laporan, grafik, dan notifikasi tanpa menulis kode baru.
+              Membangun ulang platform keuangan yang sudah berjalan menjadi satu aplikasi low-code dengan Go dan Nuxt. Auth, page, report, chart, workflow, dan notification builder disatukan sehingga tim bisa menyusun halaman, formulir, alur kerja, laporan, grafik, dan notifikasi tanpa menulis kode baru.
             </p>
             <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>NATS</li><li>Nuxt</li><li>Low-Code</li></ul>
             <div class="project-links">
@@ -273,68 +271,9 @@
           </div>
           <ul class="metrics">
             <li data-i18n="p1.m1"><strong>6 builder</strong> dalam satu platform</li>
-            <li data-i18n="p1.m2"><strong>Semi-microservice</strong> Go + Nuxt</li>
+            <li data-i18n="p1.m2"><strong>Go + Nuxt</strong> dalam satu aplikasi</li>
             <li data-i18n="p1.m3"><strong>Tanpa kode</strong> fitur lewat konfigurasi</li>
           </ul>
-        </article>
-        <article class="project reveal" data-category="backend web">
-          <div class="project-top">
-            <span class="project-badge">Backend</span>
-            <span class="project-year">2025–2026</span>
-          </div>
-          <h3 data-i18n="p2.t">Platform Keuangan (Laravel)</h3>
-          <p data-i18n="p2.d">
-            Versi yang dipakai pengguna setiap hari: transaksi massal lewat Excel, klaim dan pembayaran, perhitungan pajak, laporan, dan invoice. Banyak perubahan datang langsung dari masukan pengguna.
-          </p>
-          <ul class="metrics">
-            <li data-i18n="p2.m1"><strong>Klaim</strong> &amp; pembayaran</li>
-            <li data-i18n="p2.m2"><strong>Transaksi massal</strong> via Excel</li>
-            <li data-i18n="p2.m3"><strong>Laporan</strong> &amp; invoice</li>
-          </ul>
-          <ul class="tags"><li>PHP</li><li>Laravel</li><li>Vue</li><li>SQL</li></ul>
-          <div class="project-links">
-            <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
-          </div>
-        </article>
-        <article class="project project-wide project-split project-stats reveal" data-category="data">
-          <div class="project-body">
-            <div class="project-top">
-              <span class="project-badge">Data</span>
-              <span class="project-year">2026</span>
-            </div>
-            <h3 data-i18n="p3.t">Engine Import Excel/CSV Skala Besar</h3>
-            <p data-i18n="p3.d">
-              Pengguna mengunggah Excel atau CSV sampai sekitar 1 GB. Setiap kolom dipetakan ke field tujuan lewat template, lalu tiap baris divalidasi: wajib isi, format, nilai pilihan, dan duplikat. Baris yang gagal dikembalikan sebagai file Excel dengan alasan di tiap baris, jadi pengguna tinggal memperbaiki dan mengunggah ulang. Data yang lolos dimuat dengan COPY ke tabel terpisah lalu dipasang sebagai partisi, sehingga tabel yang sedang dipakai tidak terkunci.
-            </p>
-            <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>MinIO</li><li>2PC</li></ul>
-            <div class="project-links">
-              <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
-            </div>
-          </div>
-          <ul class="metrics">
-            <li data-i18n="p3.m1"><strong>1 juta</strong> baris &lt; 5 menit</li>
-            <li data-i18n="p3.m2"><strong>Validasi</strong> per baris</li>
-            <li data-i18n="p3.m3"><strong>Excel</strong> berisi baris gagal</li>
-          </ul>
-        </article>
-        <article class="project reveal" data-category="ai">
-          <div class="project-top">
-            <span class="project-badge">AI</span>
-            <span class="project-year">2026</span>
-          </div>
-          <h3 data-i18n="p4.t">Asisten AI di Dalam Aplikasi</h3>
-          <p data-i18n="p4.d">
-            Asisten chat yang menjawab dari dokumen panduan (RAG) dan data aplikasi, dengan akses per role dan data pribadi yang tidak pernah dikirim ke model.
-          </p>
-          <ul class="metrics">
-            <li data-i18n="p4.m1"><strong>RAG</strong> dengan pgvector</li>
-            <li data-i18n="p4.m2"><strong>Akses</strong> per role</li>
-            <li data-i18n="p4.m3"><strong>Data pribadi</strong> tersaring</li>
-          </ul>
-          <ul class="tags"><li>Go</li><li>LLM API</li><li>pgvector</li><li>RAG</li></ul>
-          <div class="project-links">
-            <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
-          </div>
         </article>
         <article class="project project-wide project-split reveal" data-category="oss">
           <div class="project-body">
@@ -356,22 +295,6 @@
           </div>
           <div class="project-shot"><img src="/assets/img/smart-filler-demo.jpg" width="1040" height="872" loading="lazy" alt="Formulir pendaftaran yang diisi otomatis oleh Smart Filler dengan data sintetis" data-i18n-attr="alt:p6.shot"></div>
         </article>
-        <article class="project project-span-md reveal" data-category="backend data web">
-          <div class="project-top">
-            <span class="project-badge">ERP</span>
-            <span class="project-year">2021–2025</span>
-          </div>
-          <h3 data-i18n="p5.t">Modul ERP, Laporan, dan Aplikasi Mobile</h3>
-          <p data-i18n="p5.d">
-            Pengembangan modul ERP untuk klien, termasuk sebagai project leader. Laporan ringkasan dipercepat dengan
-            MongoDB, export dan import data besar dipindah ke Python Flask dengan antrean, dan aplikasi mobile
-            dibangun dengan Flutter di atas API Laravel.
-          </p>
-          <ul class="tags"><li>Laravel</li><li>MySQL</li><li>MongoDB</li><li>Flask</li><li>Flutter</li></ul>
-          <div class="project-links">
-            <a href="#contact" data-i18n="link.discuss">Diskusikan →</a>
-          </div>
-        </article>
       </div>
     </section>
 
@@ -386,9 +309,9 @@
           <div class="when" data-i18n="exp.0.when">Agu 2025 – Nov 2026</div>
           <div class="what">
             <h3 data-i18n="exp.0.t">Backend Developer (Kontrak) · <span>PT Dynamic Talenta Navigator</span></h3>
-            <p data-i18n="exp.0.d"><strong>Semarang, on-site</strong> — backend inti di balik platform keuangan berskala besar: dari monolit Laravel sampai rebuild low-code semi-microservice Go + Nuxt, termasuk engine import ~1 GB dan asisten AI di dalam aplikasi.</p>
+            <p data-i18n="exp.0.d"><strong>Semarang, on-site</strong> — backend inti di balik platform keuangan berskala besar: dari monolit Laravel sampai rebuild low-code dengan Go + Nuxt, termasuk engine import ~1 GB dan asisten AI di dalam aplikasi.</p>
             <ul>
-              <li data-i18n="exp.0.a">Ikut membangun ulang platform keuangan dari monolit Laravel ke arsitektur semi-microservice Go + Nuxt; menyatukan auth, page, report, chart, workflow, dan notification builder sehingga fitur bisa dikonfigurasi tanpa menulis kode baru.</li>
+              <li data-i18n="exp.0.a">Ikut membangun ulang platform keuangan dari monolit Laravel ke aplikasi low-code dengan Go + Nuxt; menyatukan auth, page, report, chart, workflow, dan notification builder sehingga fitur bisa dikonfigurasi tanpa menulis kode baru.</li>
               <li data-i18n="exp.0.b">Membangun engine import Excel/CSV (Go, PostgreSQL, MinIO, 2PC) untuk file ~1 GB: pemetaan kolom berbasis template, validasi per baris, laporan baris gagal dalam Excel, dan COPY ke partisi terpisah — <strong>1 juta baris selesai di bawah 5 menit</strong> tanpa mengunci tabel produksi.</li>
               <li data-i18n="exp.0.c">Membangun asisten AI dalam aplikasi (RAG + pgvector, function calling) dengan akses per role dan penyaringan data pribadi, sehingga data sensitif tidak pernah dikirim ke model.</li>
               <li data-i18n="exp.0.g">Membangun REST API Hono (Deno) + Supabase dengan login email/OAuth, OTP, dan CI/CD; mengembangkan admin panel Nuxt + Firebase untuk aplikasi klien.</li>
@@ -573,7 +496,7 @@
     </svg>
   </div>
 
-  <script src="/assets/js/i18n.js?v=20261218e" defer></script>
-  <script src="/assets/js/main.js?v=20261218e" defer></script>
+  <script src="/assets/js/i18n.js?v=20261218f" defer></script>
+  <script src="/assets/js/main.js?v=20261218f" defer></script>
 </body>
 </html>
