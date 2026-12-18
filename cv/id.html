@@ -104,7 +104,7 @@
       <p class="when">Agu 2025 - Nov 2026</p>
     </div>
     <ul>
-      <li>Backend inti di balik platform keuangan berskala besar: ikut membangun ulang monolit Laravel menjadi microservice Go dengan frontend Nuxt, tempat halaman, formulir, alur kerja, dan laporan bisa dikonfigurasi tanpa kode baru.</li>
+      <li>Backend inti di balik platform keuangan berskala besar: ikut membangun ulang monolit Laravel menjadi aplikasi low-code dengan arsitektur semi-microservice Go + Nuxt; menyatukan auth, page, report, chart, workflow, dan notification builder sehingga fitur bisa dikonfigurasi tanpa kode baru.</li>
       <li>Membangun engine import Excel/CSV (Go + PostgreSQL) untuk <strong>file ~1 GB</strong> dengan pemetaan kolom berbasis template, validasi per baris, dan laporan baris gagal dalam Excel; memuat <strong>1 juta baris di bawah 5 menit</strong> lewat COPY ke partisi terpisah tanpa mengunci tabel produksi.</li>
       <li>Membangun asisten AI di dalam aplikasi (RAG dengan pgvector, function calling) dengan akses per role dan penyaringan data pribadi, sehingga data sensitif tidak pernah dikirim ke model.</li>
       <li>Membangun REST API dengan Hono di Deno + Supabase (login email/OAuth, OTP) beserta CI/CD, dan admin panel Nuxt + Firebase untuk aplikasi klien.</li>
@@ -154,10 +154,10 @@
   <h2>Proyek Pilihan</h2>
   <div class="project">
     <div class="project-head">
-      <p><span class="project-title">Engine Import Excel/CSV Skala Besar</span> <span class="project-stack">- Go, PostgreSQL, MinIO, 2PC</span></p>
+      <p><span class="project-title">Platform Keuangan Low-Code (Semi-Microservice)</span> <span class="project-stack">- Go, Nuxt, PostgreSQL, NATS</span></p>
       <p class="when">2026</p>
     </div>
-    <p>Menangani unggahan hingga <strong>~1 GB</strong> dengan pemetaan kolom berbasis template, validasi per baris (wajib isi, format, nilai pilihan, duplikat), dan laporan baris gagal dalam Excel; memuat <strong>1 juta baris di bawah 5 menit</strong> lewat COPY ke partisi terpisah.</p>
+    <p>Menyatukan platform keuangan yang sudah berjalan menjadi satu aplikasi low-code dengan auth, page, report, chart, workflow, dan notification builder di atas arsitektur semi-microservice Go + Nuxt. Tim bisa menyusun halaman, formulir, alur kerja, laporan, grafik, dan notifikasi tanpa kode baru; termasuk engine import Excel/CSV yang memuat <strong>1 juta baris di bawah 5 menit</strong> dari file ~1 GB.</p>
   </div>
   <div class="project">
     <div class="project-head">
