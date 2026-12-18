@@ -22,7 +22,7 @@
     'hero.title': 'A developer who enjoys <span class="accent">untangling hard problems</span>.',
     'hero.lead': 'Hi, I\'m <strong>Fahmi Ramadhani</strong>, a developer. Over the last five years I have worked on ERP systems, mobile apps, and financial platforms, from Laravel and MySQL to Go microservices, PostgreSQL, and Nuxt. The stuck parts usually land on my desk: slow imports, heavy queries, and bugs that are hard to trace.',
     'hero.cta.projects': 'View projects',
-    'hero.cta.cv': 'Download CV',
+    'hero.cta.cv': 'Download CV (English)',
     'hero.social': 'Social links',
     'kaori.toggle': 'Turn on Kaori mode',
     'kaori.off': 'Kaori mode on · turn off',

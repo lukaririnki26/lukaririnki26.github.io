@@ -5,6 +5,19 @@
     'js.copy.manual': 'Salin manual: ' };
   function t(key) { return (window.i18n && window.i18n.t(key)) || FALLBACK[key]; }
 
+  // Hero CV download follows the active language (English / Indonesian).
+  var heroCv = document.getElementById('hero-cv');
+  function syncHeroCv(lang) {
+    if (!heroCv) return;
+    var id = lang === 'id';
+    heroCv.setAttribute('href', id ? '/assets/cv-id.pdf' : '/assets/cv.pdf');
+    heroCv.setAttribute('download', id ? 'CV-Fahmi-Ramadhani-ID.pdf' : 'CV-Fahmi-Ramadhani.pdf');
+  }
+  if (heroCv) {
+    syncHeroCv(window.i18n ? window.i18n.lang() : (root.getAttribute('data-lang') || 'id'));
+    if (window.i18n) window.i18n.onChange(syncHeroCv);
+  }
+
   // Theme: light by default; dark only once the visitor picks it.
   var themeBtn = document.querySelector('.theme-toggle');
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
