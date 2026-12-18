@@ -19,7 +19,7 @@
   html { background: #e5e7eb; }
   body {
     max-width: 210mm; margin: 24px auto; padding: 11mm 12mm; background: #fff; color: #111827;
-    font: 8.75pt/1.32 Arial, "Liberation Sans", Helvetica, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    font: 8.6pt/1.3 Arial, "Liberation Sans", Helvetica, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   @media print { html { background: #fff; } body { margin: 0; padding: 0; max-width: none; } }
   header {
@@ -36,7 +36,7 @@
   .contact { margin: 4px 0 0; color: #374151; font-size: 8.3pt; line-height: 1.35; }
   .contact a { color: inherit; text-decoration: none; }
   h2 {
-    margin: 7px 0 3px; padding-bottom: 1.5px; border-bottom: 1.5px solid #a5b4fc;
+    margin: 6.5px 0 3px; padding-bottom: 1.5px; border-bottom: 1.5px solid #a5b4fc;
     color: #3730a3; font-size: 9.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: .07em;
   }
   p { margin: 0; }
@@ -104,11 +104,11 @@
       <p class="when">Agu 2025 - Nov 2026</p>
     </div>
     <ul>
-      <li>Membangun ulang platform keuangan berskala besar dari monolit Laravel menjadi microservice Go dengan frontend Nuxt; sebagian besar halaman, formulir, alur kerja, dan laporan bisa dikonfigurasi tanpa menulis kode baru.</li>
-      <li>Membangun engine import Excel/CSV (Go + PostgreSQL) untuk <strong>file ~1 GB</strong> dengan pemetaan kolom berbasis template, validasi per baris, dan laporan baris gagal dalam Excel; memuat <strong>1 juta baris di bawah 5 menit</strong> tanpa mengunci tabel yang sedang dipakai.</li>
-      <li>Membangun asisten AI di dalam aplikasi (RAG dengan pgvector, function calling) dengan akses per role; data pribadi tidak pernah dikirim ke model.</li>
+      <li>Backend inti di balik platform keuangan berskala besar: ikut membangun ulang monolit Laravel menjadi microservice Go dengan frontend Nuxt, tempat halaman, formulir, alur kerja, dan laporan bisa dikonfigurasi tanpa kode baru.</li>
+      <li>Membangun engine import Excel/CSV (Go + PostgreSQL) untuk <strong>file ~1 GB</strong> dengan pemetaan kolom berbasis template, validasi per baris, dan laporan baris gagal dalam Excel; memuat <strong>1 juta baris di bawah 5 menit</strong> lewat COPY ke partisi terpisah tanpa mengunci tabel produksi.</li>
+      <li>Membangun asisten AI di dalam aplikasi (RAG dengan pgvector, function calling) dengan akses per role dan penyaringan data pribadi, sehingga data sensitif tidak pernah dikirim ke model.</li>
       <li>Membangun REST API dengan Hono di Deno + Supabase (login email/OAuth, OTP) beserta CI/CD, dan admin panel Nuxt + Firebase untuk aplikasi klien.</li>
-      <li>Mengintegrasikan Kafka (producer dan consumer) di backend Laravel; menyiapkan deploy Docker, CI GitHub Actions, dan monitoring Grafana/Prometheus/Loki di beberapa server.</li>
+      <li>Mengintegrasikan Kafka (producer dan consumer) di backend Laravel; menyiapkan deploy Docker, CI GitHub Actions, dan observability Grafana/Prometheus/Loki di beberapa server.</li>
     </ul>
   </div>
   <div class="job">
@@ -117,7 +117,7 @@
       <p class="when">Jul 2025 - Agu 2025</p>
     </div>
     <ul>
-      <li>Membangun platform keuangan dengan API Laravel dan frontend Angular.</li>
+      <li>Kontrak singkat untuk mempercepat pengiriman fitur API Laravel di platform keuangan dengan frontend Angular.</li>
     </ul>
   </div>
   <div class="job">
@@ -126,9 +126,9 @@
       <p class="when">Sep 2023 - Feb 2025</p>
     </div>
     <ul>
-      <li>Mengembangkan dan mengoptimalkan modul ERP serta mengintegrasikan fitur baru ke sistem yang sudah berjalan, sekaligus memimpin beberapa modul sebagai project leader.</li>
-      <li>Mempercepat laporan ringkasan dengan MongoDB dan memindahkan import/export data besar ke Python Flask dengan sistem antrean.</li>
-      <li>Merancang flowchart proses bersama klien, memberi arahan teknis ke tim, dan membangun aplikasi mobile dengan Flutter di atas API Laravel.</li>
+      <li>Memegang beberapa modul ERP end-to-end sebagai project leader: menerjemahkan kebutuhan klien jadi flowchart proses, memberi arahan teknis, dan mengintegrasikan fitur baru dengan aman ke sistem yang sudah berjalan.</li>
+      <li>Mempercepat laporan ringkasan dengan MongoDB dan memindahkan import/export data besar ke Python Flask + sistem antrean, sehingga proses berat tidak mengganggu aplikasi utama.</li>
+      <li>Membangun aplikasi mobile Flutter di atas API Laravel, memperluas produk dari web ke mobile.</li>
     </ul>
   </div>
   <div class="job">
@@ -138,7 +138,7 @@
     </div>
     <ul>
       <li>Membangun dan mengembangkan aplikasi web klien yang responsif dengan Laravel, Bootstrap, jQuery, dan MySQL.</li>
-      <li>Berdiskusi langsung dengan klien untuk membuat dan menyesuaikan aplikasi; bekerja sama lewat Git.</li>
+      <li>Berdiskusi langsung dengan klien untuk menerjemahkan kebutuhan menjadi fitur, lalu menyesuaikannya dengan cepat lewat alur kerja Git.</li>
     </ul>
   </div>
   <div class="job">
@@ -147,7 +147,7 @@
       <p class="when">Okt 2019 - Mar 2020</p>
     </div>
     <ul>
-      <li>Membuat aplikasi desktop Delphi untuk membantu kinerja ASN dan membantu pelaksanaan pelatihan.</li>
+      <li>Membuat aplikasi desktop Delphi untuk membantu kinerja ASN dan mendukung pelaksanaan pelatihan pengguna.</li>
     </ul>
   </div>
 

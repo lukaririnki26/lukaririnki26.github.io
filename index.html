@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Oxanium:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261218b">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261218c">
 
   <script>
     // Apply theme and language before first paint to avoid a flash.
@@ -119,7 +119,6 @@
             <a class="btn btn-primary" href="#projects" data-i18n="hero.cta.projects">Lihat proyek</a>
             <a class="btn btn-ghost" href="/assets/cv.pdf" download="CV-Fahmi-Ramadhani.pdf" data-i18n="hero.cta.cv">Unduh CV</a>
           </div>
-          <button class="kaori-off" type="button" hidden data-i18n="kaori.off">Mode Kaori aktif · matikan</button>
           <ul class="hero-social" data-i18n-attr="aria-label:hero.social" aria-label="Tautan sosial">
             <li><a href="https://github.com/lukaririnki26" target="_blank" rel="noopener" aria-label="GitHub">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
@@ -380,20 +379,20 @@
     <section class="section container" id="experience" aria-labelledby="experience-title">
       <div class="section-head reveal">
         <p class="kicker" data-i18n="exp.kicker">Pengalaman</p>
-        <h2 id="experience-title" data-i18n="exp.title">Perjalanan kerja.</h2>
+        <h2 id="experience-title" data-i18n="exp.title">Lima tahun memegang bagian yang paling rumit.</h2>
       </div>
       <ol class="timeline reveal-line">
         <li class="reveal">
           <div class="when" data-i18n="exp.0.when">Agu 2025 – Nov 2026</div>
           <div class="what">
             <h3 data-i18n="exp.0.t">Backend Developer (Kontrak) · <span>PT Dynamic Talenta Navigator</span></h3>
-            <p data-i18n="exp.0.d">Semarang, on-site. Beberapa proyek klien dan internal, dengan sebuah platform keuangan sebagai proyek utama.</p>
+            <p data-i18n="exp.0.d"><strong>Semarang, on-site</strong> — backend inti di balik platform keuangan berskala besar: dari monolit Laravel sampai rebuild microservice Go + Nuxt, termasuk engine import ~1 GB dan asisten AI di dalam aplikasi.</p>
             <ul>
-              <li data-i18n="exp.0.a">Platform keuangan dari versi Laravel sampai versi microservice Go dan Nuxt, termasuk engine import 1 juta baris di bawah 5 menit dan asisten AI.</li>
-              <li data-i18n="exp.0.b">Backend API dengan Hono di Deno + Supabase (login email/OAuth, OTP) dan CI/CD ke Supabase.</li>
-              <li data-i18n="exp.0.c">Admin panel Nuxt + Firebase untuk aplikasi klien.</li>
-              <li data-i18n="exp.0.g">Integrasi Kafka (producer dan consumer) di backend Laravel.</li>
-              <li data-i18n="exp.0.e">Menyiapkan deploy, monitoring, dan observability untuk beberapa server.</li>
+              <li data-i18n="exp.0.a">Ikut membangun ulang platform keuangan dari monolit Laravel ke microservice Go + Nuxt; halaman, formulir, alur kerja, dan laporan kini bisa dikonfigurasi tanpa menulis kode baru.</li>
+              <li data-i18n="exp.0.b">Membangun engine import Excel/CSV (Go, PostgreSQL, MinIO, 2PC) untuk file ~1 GB: pemetaan kolom berbasis template, validasi per baris, laporan baris gagal dalam Excel, dan COPY ke partisi terpisah — <strong>1 juta baris selesai di bawah 5 menit</strong> tanpa mengunci tabel produksi.</li>
+              <li data-i18n="exp.0.c">Membangun asisten AI dalam aplikasi (RAG + pgvector, function calling) dengan akses per role dan penyaringan data pribadi, sehingga data sensitif tidak pernah dikirim ke model.</li>
+              <li data-i18n="exp.0.g">Membangun REST API Hono (Deno) + Supabase dengan login email/OAuth, OTP, dan CI/CD; mengembangkan admin panel Nuxt + Firebase untuk aplikasi klien.</li>
+              <li data-i18n="exp.0.e">Mengintegrasikan Kafka (producer &amp; consumer) ke backend Laravel, lalu menyiapkan deploy Docker, GitHub Actions CI, dan observability Grafana/Prometheus/Loki di beberapa server.</li>
             </ul>
           </div>
         </li>
@@ -401,19 +400,19 @@
           <div class="when" data-i18n="exp.f.when">Jul 2025 – Agu 2025</div>
           <div class="what">
             <h3 data-i18n="exp.f.t">Backend Developer (Freelance) · <span>PT Dynamic Talenta Navigator</span></h3>
-            <p data-i18n="exp.f.d">Remote. Platform keuangan dengan API Laravel dan frontend Angular.</p>
+            <p data-i18n="exp.f.d"><strong>Remote</strong> — kontrak singkat untuk mempercepat pengiriman fitur API Laravel di platform keuangan dengan frontend Angular.</p>
           </div>
         </li>
         <li class="reveal">
           <div class="when" data-i18n="exp.1.when">Sep 2023 – Feb 2025</div>
           <div class="what">
             <h3>Senior Full-Stack Developer · <span>PT Lingkar Kreasi (Circle Creative)</span></h3>
-            <p data-i18n="exp.1.d">Bali &amp; Jakarta. Pengembangan ERP, sekaligus memimpin beberapa modul.</p>
+            <p data-i18n="exp.1.d"><strong>Bali &amp; Jakarta</strong> — memegang beberapa modul ERP dari kebutuhan klien sampai rilis, sekaligus memimpin tim sebagai project leader.</p>
             <ul>
-              <li data-i18n="exp.1.a">Mengembangkan dan mengoptimalkan modul ERP, serta mengintegrasikan fitur baru ke sistem yang sudah berjalan.</li>
-              <li data-i18n="exp.1.b">Mempercepat laporan ringkasan dengan MongoDB dan import/export data besar dengan Python Flask + antrean.</li>
-              <li data-i18n="exp.1.c">Membuat flowchart proses dan memberi arahan ke tim sebagai project leader.</li>
-              <li data-i18n="exp.1.e">Membangun aplikasi mobile dengan Flutter dan Laravel.</li>
+              <li data-i18n="exp.1.a">Memimpin modul ERP end-to-end: menyusun flowchart proses bersama klien dan memberi arahan teknis ke tim sebagai project leader.</li>
+              <li data-i18n="exp.1.c">Mengembangkan dan mengoptimalkan modul ERP serta mengintegrasikan fitur baru dengan aman ke sistem yang sudah berjalan.</li>
+              <li data-i18n="exp.1.b">Mempercepat laporan ringkasan dengan MongoDB dan memindahkan import/export data besar ke Python Flask + sistem antrean, sehingga proses berat tidak mengganggu aplikasi utama.</li>
+              <li data-i18n="exp.1.e">Membangun aplikasi mobile Flutter di atas API Laravel, memperluas produk dari web ke mobile.</li>
             </ul>
           </div>
         </li>
@@ -421,11 +420,11 @@
           <div class="when" data-i18n="exp.2.when">Jun 2021 – Sep 2023</div>
           <div class="what">
             <h3>Full-Stack Developer · <span>PT Lingkar Kreasi (Circle Creative)</span></h3>
-            <p data-i18n="exp.2.d">Bandung &amp; Banten. Aplikasi web untuk klien dengan Laravel, Bootstrap, jQuery, dan MySQL.</p>
+            <p data-i18n="exp.2.d"><strong>Bandung &amp; Banten</strong> — fondasi full-stack: mengirim aplikasi web klien yang responsif dengan Laravel, Bootstrap, jQuery, dan MySQL, langsung berdialog dengan pengguna.</p>
             <ul>
-              <li data-i18n="exp.2.a">Menambah dan memperbarui fitur sistem web yang sudah berjalan, sampai responsif dan rapi.</li>
-              <li data-i18n="exp.2.b">Berdiskusi langsung dengan klien untuk membuat dan menyesuaikan aplikasi.</li>
-              <li data-i18n="exp.2.c">Bekerja dengan tim lewat Git supaya kode tetap terstruktur.</li>
+              <li data-i18n="exp.2.a">Menambah dan memperbarui fitur di sistem web yang sudah berjalan, menjaga performa dan tampilan tetap responsif.</li>
+              <li data-i18n="exp.2.b">Berdiskusi langsung dengan klien untuk menerjemahkan kebutuhan menjadi fitur, lalu menyesuaikannya dengan cepat lewat alur kerja Git.</li>
+              <li data-i18n="exp.2.c">Bekerja sama dengan tim lewat Git untuk menjaga kode tetap rapi dan mudah dirawat.</li>
             </ul>
           </div>
         </li>
@@ -433,7 +432,7 @@
           <div class="when" data-i18n="exp.3.when">Okt 2019 – Mar 2020</div>
           <div class="what">
             <h3 data-i18n="exp.3.t">Desktop Programmer (Magang) · <span>VEDC Malang</span></h3>
-            <p data-i18n="exp.3.d">Membuat aplikasi desktop dengan Delphi untuk membantu kinerja ASN, dan membantu pelaksanaan pelatihan.</p>
+            <p data-i18n="exp.3.d">Membuat aplikasi desktop Delphi untuk membantu kinerja ASN, sekaligus mendukung pelaksanaan pelatihan pengguna.</p>
           </div>
         </li>
       </ol>
@@ -499,6 +498,45 @@
     </div>
   </footer>
 
+  <button class="kaori-off" type="button" hidden data-i18n="kaori.off">Mode Kaori aktif · matikan</button>
+  <!-- Kaori mode: full-screen anime transformation (toggled by clicking the hero avatar). -->
+  <div class="kaori-world" aria-hidden="true">
+    <div class="kw-glow"></div>
+    <div class="kw-portrait"></div>
+    <div class="kw-ring"></div>
+  </div>
+  <div class="kw-fx" aria-hidden="true">
+    <div class="kw-petals">
+      <span class="kw-petal" style="--l:4%;--s:14px;--d:12.7s;--delay:-4.6s"></span>
+      <span class="kw-petal" style="--l:9%;--s:10px;--d:7.4s;--delay:-6.1s"></span>
+      <span class="kw-petal" style="--l:14%;--s:14px;--d:10.5s;--delay:-10.1s"></span>
+      <span class="kw-petal" style="--l:19%;--s:12px;--d:7.2s;--delay:-5.1s"></span>
+      <span class="kw-petal" style="--l:24%;--s:10px;--d:8.4s;--delay:-6.3s"></span>
+      <span class="kw-petal" style="--l:29%;--s:10px;--d:12.0s;--delay:-1.8s"></span>
+      <span class="kw-petal" style="--l:34%;--s:12px;--d:10.8s;--delay:-6.6s"></span>
+      <span class="kw-petal" style="--l:40%;--s:10px;--d:10.5s;--delay:-4.7s"></span>
+      <span class="kw-petal" style="--l:46%;--s:12px;--d:7.3s;--delay:-9.5s"></span>
+      <span class="kw-petal" style="--l:52%;--s:14px;--d:9.5s;--delay:-6.2s"></span>
+      <span class="kw-petal" style="--l:58%;--s:18px;--d:8.9s;--delay:-9.1s"></span>
+      <span class="kw-petal" style="--l:64%;--s:12px;--d:7.6s;--delay:-6.5s"></span>
+      <span class="kw-petal" style="--l:70%;--s:12px;--d:9.2s;--delay:-6.3s"></span>
+      <span class="kw-petal" style="--l:75%;--s:10px;--d:10.4s;--delay:-7.0s"></span>
+      <span class="kw-petal" style="--l:80%;--s:16px;--d:11.1s;--delay:-5.0s"></span>
+      <span class="kw-petal" style="--l:85%;--s:14px;--d:9.8s;--delay:-10.2s"></span>
+      <span class="kw-petal" style="--l:90%;--s:14px;--d:8.8s;--delay:-8.8s"></span>
+      <span class="kw-petal" style="--l:95%;--s:21px;--d:11.7s;--delay:-1.4s"></span>
+      <span class="kw-petal" style="--l:12%;--s:14px;--d:10.2s;--delay:-9.7s"></span>
+      <span class="kw-petal" style="--l:37%;--s:21px;--d:9.7s;--delay:-6.9s"></span>
+      <span class="kw-petal" style="--l:63%;--s:10px;--d:7.7s;--delay:-4.9s"></span>
+      <span class="kw-petal" style="--l:88%;--s:24px;--d:9.1s;--delay:-10.3s"></span>
+    </div>
+    <div class="kw-flash"></div>
+    <div class="kw-banner">
+      <span class="kw-banner-main">KAORI MODE</span>
+      <span class="kw-banner-sub">四月は君の嘘 · SPRING AWAKENED</span>
+    </div>
+  </div>
+
   <!-- Floating dancing buddy: decorative; main.js lets visitors drag it anywhere on screen. -->
   <div class="buddy">
     <svg viewBox="0 0 120 150" aria-hidden="true" focusable="false">
@@ -535,7 +573,7 @@
     </svg>
   </div>
 
-  <script src="/assets/js/i18n.js?v=20261218b" defer></script>
-  <script src="/assets/js/main.js?v=20261218b" defer></script>
+  <script src="/assets/js/i18n.js?v=20261218c" defer></script>
+  <script src="/assets/js/main.js?v=20261218c" defer></script>
 </body>
 </html>

@@ -14,12 +14,12 @@
   Indonesian version: cv/id.html -> assets/cv-id.pdf
 -->
 <style>
-  @page { size: A4; margin: 9mm 12mm; }
+  @page { size: A4; margin: 8mm 12mm; }
   * { box-sizing: border-box; }
   html { background: #e5e7eb; }
   body {
     max-width: 210mm; margin: 24px auto; padding: 11mm 12mm; background: #fff; color: #111827;
-    font: 8.9pt/1.34 Arial, "Liberation Sans", Helvetica, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    font: 8.65pt/1.31 Arial, "Liberation Sans", Helvetica, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   @media print { html { background: #fff; } body { margin: 0; padding: 0; max-width: none; } }
   header {
@@ -36,12 +36,12 @@
   .contact { margin: 4px 0 0; color: #374151; font-size: 8.3pt; line-height: 1.35; }
   .contact a { color: inherit; text-decoration: none; }
   h2 {
-    margin: 8px 0 3px; padding-bottom: 1.5px; border-bottom: 1.5px solid #a5b4fc;
+    margin: 7px 0 3px; padding-bottom: 1.5px; border-bottom: 1.5px solid #a5b4fc;
     color: #3730a3; font-size: 9.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: .07em;
   }
   p { margin: 0; }
   strong { font-weight: 700; color: #111827; }
-  .job { margin-top: 4.5px; break-inside: avoid; }
+  .job { margin-top: 4px; break-inside: avoid; }
   .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   .job-title { font-weight: 700; color: #111827; }
   .org { color: #374151; }
@@ -104,11 +104,11 @@
       <p class="when">Aug 2025 - Nov 2026</p>
     </div>
     <ul>
-      <li>Rebuilt a large-scale financial platform from a Laravel monolith into Go microservices with a Nuxt frontend; most pages, forms, workflows, and reports are configurable without writing new code.</li>
-      <li>Built a Go + PostgreSQL Excel/CSV import engine for <strong>~1 GB files</strong> with template-based column mapping, per-row validation, and an Excel error report; loads <strong>1 million rows in under 5 minutes</strong> without locking tables in use.</li>
-      <li>Built an in-app AI assistant (RAG with pgvector, function calling) with role-based access; personal data is never sent to the model.</li>
-      <li>Built a REST API with Hono on Deno + Supabase (email/OAuth login, OTP) with CI/CD, and a Nuxt + Firebase admin panel for a client app.</li>
-      <li>Integrated Kafka (producer and consumer) into a Laravel backend; set up Docker deployment, GitHub Actions CI, and Grafana/Prometheus/Loki monitoring across several servers.</li>
+      <li>Core backend engineer on a large financial platform: helped rebuild its Laravel monolith into Go microservices with a Nuxt frontend, where pages, forms, workflows, and reports are configurable without new code.</li>
+      <li>Built a Go + PostgreSQL Excel/CSV import engine for <strong>~1 GB files</strong> with template-based column mapping, per-row validation, and an Excel error report; loads <strong>1 million rows in under 5 minutes</strong> via COPY into a staged partition without locking production tables.</li>
+      <li>Built an in-app AI assistant (RAG with pgvector, function calling) with role-based access and PII filtering, so personal data never reaches the model.</li>
+      <li>Built a REST API with Hono on Deno + Supabase (email/OAuth login, OTP) and CI/CD, plus a Nuxt + Firebase admin panel for a client app.</li>
+      <li>Integrated Kafka (producer and consumer) into a Laravel backend; set up Docker deployment, GitHub Actions CI, and Grafana/Prometheus/Loki observability across several servers.</li>
     </ul>
   </div>
   <div class="job">
@@ -117,7 +117,7 @@
       <p class="when">Jul 2025 - Aug 2025</p>
     </div>
     <ul>
-      <li>Developed a financial platform with a Laravel API and an Angular frontend.</li>
+      <li>Delivered Laravel API features for a financial platform with an Angular frontend in a short remote engagement.</li>
     </ul>
   </div>
   <div class="job">
@@ -126,9 +126,9 @@
       <p class="when">Sep 2023 - Feb 2025</p>
     </div>
     <ul>
-      <li>Developed and optimized ERP modules and integrated new features into a running system, leading several modules as project leader.</li>
-      <li>Sped up summary reports with MongoDB and moved large data imports/exports to Python Flask with a queue system.</li>
-      <li>Designed process flowcharts with clients, gave technical direction to the team, and built a mobile app with Flutter on a Laravel API.</li>
+      <li>Owned several ERP modules end-to-end as project leader: turned client needs into process flowcharts, gave technical direction, and integrated new features safely into a running system.</li>
+      <li>Sped up summary reports with MongoDB and moved large imports/exports to Python Flask + a job queue, so heavy jobs no longer tie up the main application.</li>
+      <li>Built a Flutter mobile app on a Laravel API, extending the product from web to mobile.</li>
     </ul>
   </div>
   <div class="job">
@@ -138,7 +138,7 @@
     </div>
     <ul>
       <li>Built and extended responsive client web applications with Laravel, Bootstrap, jQuery, and MySQL.</li>
-      <li>Worked directly with clients to shape and adjust applications to their needs; collaborated through Git.</li>
+      <li>Worked directly with clients to translate needs into features, iterating quickly through a Git workflow.</li>
     </ul>
   </div>
   <div class="job">
@@ -147,7 +147,7 @@
       <p class="when">Oct 2019 - Mar 2020</p>
     </div>
     <ul>
-      <li>Built a Delphi desktop app to support civil servants' work and assisted in running training sessions.</li>
+      <li>Built a Delphi desktop app to help civil servants work more efficiently and supported user training sessions.</li>
     </ul>
   </div>
 
