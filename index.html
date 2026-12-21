@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Oxanium:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261218c">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261221a">
 
   <script>
     // Apply theme and language before first paint to avoid a flash.
@@ -460,39 +460,79 @@
     </div>
   </div>
 
-  <!-- Floating dancing buddy: decorative; main.js lets visitors drag it anywhere on screen. -->
+  <!-- Floating buddy: Kaori playing the violin; decorative, and main.js lets visitors drag it anywhere on screen. -->
   <div class="buddy">
     <svg viewBox="0 0 120 150" aria-hidden="true" focusable="false">
-      <ellipse class="b-shadow" cx="60" cy="143" rx="24" ry="4"/>
+      <ellipse class="b-shadow" cx="60" cy="143" rx="26" ry="4"/>
       <g class="b-dance">
-        <path class="b-hair b-hairback" d="M32 62C28 78 32 88 30 94C40 98 50 94 60 96C70 94 80 98 90 94C88 88 92 78 88 62C88 26 32 26 32 62Z"/>
+        <!-- Long hair behind the body. -->
+        <path class="b-hair b-hairback" d="M32 57C28 73 32 83 30 89C40 93 50 89 60 91C70 89 80 93 90 89C88 83 92 73 88 57C88 21 32 21 32 57Z"/>
+        <!-- Legs. -->
         <g class="b-leg b-leg-l"><rect class="b-skin" x="51" y="112" width="7" height="24" rx="3.5"/><rect class="b-sock" x="51" y="123" width="7" height="12" rx="2"/><rect class="b-shoe" x="47.5" y="133" width="12" height="6.5" rx="3.2"/></g>
         <g class="b-leg b-leg-r"><rect class="b-skin" x="62" y="112" width="7" height="24" rx="3.5"/><rect class="b-sock" x="62" y="123" width="7" height="12" rx="2"/><rect class="b-shoe" x="60.5" y="133" width="12" height="6.5" rx="3.2"/></g>
+        <!-- Skirt. -->
         <path class="b-skirt" d="M43 104H77L83 119H37Z"/>
         <path class="b-pleat" d="M50 105L47.5 118.5M57 105L56 118.5M63 105L64 118.5M70 105L72.5 118.5"/>
-        <g class="b-arm b-arm-l"><path class="b-sleeve" d="M48 93L36 80"/><circle class="b-skin" cx="35" cy="79" r="3.8"/></g>
-        <g class="b-arm b-arm-r"><path class="b-sleeve" d="M72 93L84 80"/><circle class="b-skin" cx="85" cy="79" r="3.8"/></g>
+        <!-- Bow arm (her right, viewer's left) sleeve. -->
+        <path class="b-sleeve" d="M47 92 Q32 84 30 66"/>
+        <!-- Torso. -->
+        <rect class="b-skin" x="56" y="75" width="8" height="14" rx="3"/>
         <path class="b-top" d="M46 88Q60 84 74 88L78 107H42Z"/>
         <path class="b-dickey" d="M53 88L60 99L67 88Z"/>
         <path class="b-collar" d="M45.5 88L53 88L60 99L48.5 96.5Z"/>
         <path class="b-collar" d="M74.5 88L67 88L60 99L71.5 96.5Z"/>
         <path class="b-scarf" d="M60 99L54.5 96L55 102ZM60 99L65.5 96L65 102ZM58.6 99.5L56.5 106L60 104L63.5 106L61.4 99.5Z"/>
+        <!-- Head. -->
         <g class="b-head">
-          <circle class="b-hair" cx="60" cy="30" r="8"/>
-          <rect class="b-tie" x="54" y="35" width="12" height="3.4" rx="1.7"/>
-          <ellipse class="b-skin" cx="60" cy="61" rx="26" ry="24"/>
-          <g class="b-eye"><ellipse class="b-iris" cx="50" cy="65" rx="4" ry="5"/><circle class="b-shine" cx="51.3" cy="63.2" r="1.5"/></g>
-          <g class="b-eye"><ellipse class="b-iris" cx="70" cy="65" rx="4" ry="5"/><circle class="b-shine" cx="71.3" cy="63.2" r="1.5"/></g>
-          <ellipse class="b-blush" cx="44" cy="72.5" rx="3.6" ry="2"/>
-          <ellipse class="b-blush" cx="76" cy="72.5" rx="3.6" ry="2"/>
-          <path class="b-mouth" d="M56 74Q60 79 64 74Q60 76 56 74Z"/>
-          <path class="b-hair" d="M33 62C31 27 89 27 87 62C84 54 80 50 76 49C72 52 66 52 62 49C58 52 50 52 46 49C40 50 36 54 33 62Z"/>
-          <path class="b-hair" d="M34 58C31 70 34 82 32 90C38 86 40 76 39 62Z"/>
-          <path class="b-hair" d="M86 58C89 70 86 82 88 90C82 86 80 76 81 62Z"/>
+          <path class="b-hair" d="M34 53C31 65 34 77 32 85C38 81 40 71 39 57Z"/>
+          <path class="b-hair" d="M86 53C89 65 86 77 88 85C82 81 80 71 81 57Z"/>
+          <ellipse class="b-skin" cx="60" cy="56" rx="26" ry="24"/>
+          <g class="b-eye"><ellipse class="b-iris" cx="51.5" cy="60" rx="4" ry="5"/><circle class="b-shine" cx="52.8" cy="58.2" r="1.5"/></g>
+          <g class="b-eye"><ellipse class="b-iris" cx="70.5" cy="60" rx="4" ry="5"/><circle class="b-shine" cx="71.8" cy="58.2" r="1.5"/></g>
+          <ellipse class="b-blush" cx="44" cy="67" rx="3.6" ry="2"/>
+          <ellipse class="b-blush" cx="76" cy="67" rx="3.6" ry="2"/>
+          <path class="b-mouth" d="M56.5 68.5Q60 73.5 63.5 68.5Q60 70.5 56.5 68.5Z"/>
+          <path class="b-hair" d="M33 58C31 22 89 22 87 58C84 49 80 45 76 44C72 47 66 47 62 44C58 47 50 47 46 44C40 45 36 49 33 58Z"/>
+          <!-- Pink ribbon clip. -->
+          <g class="b-ribbon-group" transform="translate(83 44) rotate(24)">
+            <path class="b-ribbon" d="M0 0L-7 -5L-7 5Z"/>
+            <path class="b-ribbon" d="M0 0L7 -5L7 5Z"/>
+            <circle class="b-ribbon" cx="0" cy="0" r="2.4"/>
+          </g>
         </g>
+        <!-- Violin resting under the chin, scroll pointing up-right. -->
+        <g class="b-violin" transform="translate(66 81) rotate(-18)">
+          <path class="b-wood" d="M-18 0C-18 -7 -13 -10 -8 -8.5C-5 -7.5 -3 -5.5 0 -5.5C3 -5.5 5 -7.5 8 -8.5C13 -10 18 -7 18 0C18 7 13 10 8 8.5C5 7.5 3 5.5 0 5.5C-3 5.5 -5 7.5 -8 8.5C-13 10 -18 7 -18 0Z"/>
+          <rect class="b-wood-dark" x="15" y="-2.2" width="17" height="4.4" rx="1"/>
+          <circle class="b-wood" cx="33" cy="0" r="3.2"/>
+          <circle class="b-wood-dark" cx="33" cy="0" r="1.2"/>
+          <path class="b-fhole" d="M-6 -4q1.8 4 0 8"/>
+          <path class="b-fhole" d="M3 -4q1.8 4 0 8"/>
+          <line class="b-string" x1="-11" y1="-1.8" x2="19" y2="-1.8"/>
+          <line class="b-string" x1="-11" y1="-0.6" x2="19" y2="-0.6"/>
+          <line class="b-string" x1="-11" y1="0.6" x2="19" y2="0.6"/>
+          <line class="b-string" x1="-11" y1="1.8" x2="19" y2="1.8"/>
+          <rect fill="#4a2f27" x="-16.5" y="-2.4" width="6.5" height="4.8" rx="1.2"/>
+        </g>
+        <!-- Fret hand (her left, viewer's right) holding the violin neck. -->
+        <path class="b-sleeve" d="M72 92 Q82 86 90 74"/>
+        <g class="b-hand-fret">
+          <circle class="b-skin" cx="91" cy="72.5" r="4"/>
+        </g>
+        <!-- Bow grip at her right hand (30,64), tip at (96,116). -->
+        <g class="b-bow" transform="translate(30 64) rotate(38.2)">
+          <g class="b-bow-move">
+            <path class="b-bow-stick" d="M0 0Q42 -4 84 0"/>
+            <path class="b-bow-hair" d="M6 3.5L82 2.5"/>
+            <rect class="b-frog" x="-2" y="-2" width="8" height="7" rx="1.5"/>
+            <path class="b-frog" d="M82 -2L86 0L82 2Z"/>
+          </g>
+        </g>
+        <circle class="b-skin" cx="29.5" cy="64" r="4"/>
       </g>
-      <g transform="translate(98 44)"><g class="b-note"><ellipse cx="0" cy="0" rx="3.6" ry="2.7" transform="rotate(-20)"/><rect x="2.3" y="-15" width="1.6" height="15"/><path d="M3.9-15Q9-13 9-7Q8-11 3.9-12Z"/></g></g>
-      <g transform="translate(18 52)"><g class="b-note b-note-2"><ellipse cx="0" cy="0" rx="3.6" ry="2.7" transform="rotate(-20)"/><rect x="2.3" y="-15" width="1.6" height="15"/><path d="M3.9-15Q9-13 9-7Q8-11 3.9-12Z"/></g></g>
+      <!-- Floating music notes. -->
+      <g transform="translate(103 42)"><g class="b-note"><ellipse cx="0" cy="0" rx="3.6" ry="2.7" transform="rotate(-20)"/><rect x="2.3" y="-15" width="1.6" height="15"/><path d="M3.9-15Q9-13 9-7Q8-11 3.9-12Z"/></g></g>
+      <g transform="translate(14 52)"><g class="b-note b-note-2"><ellipse cx="0" cy="0" rx="3.6" ry="2.7" transform="rotate(-20)"/><rect x="2.3" y="-15" width="1.6" height="15"/><path d="M3.9-15Q9-13 9-7Q8-11 3.9-12Z"/></g></g>
     </svg>
   </div>
 
